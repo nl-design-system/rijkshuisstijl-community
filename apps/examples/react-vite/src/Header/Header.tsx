@@ -13,7 +13,7 @@ import './Header.css';
 export function Header() {
   return (
     <PageHeader>
-      <Logo organisation="Rijkshuisstijl Community">
+      <Logo organisation="Rijkshuisstijl Community" subtitle="bij NL Design System">
         <Icon icon="nederland-map" />
       </Logo>
       <NavBar>
