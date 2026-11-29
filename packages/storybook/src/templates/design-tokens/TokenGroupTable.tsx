@@ -38,5 +38,15 @@ export const TokenGroupTable = ({ path }: TokenGroupTableProps) => {
     import('@nl-design-system-community/clippy-components/clippy-token-group-table');
   }, []);
 
-  return <clippy-token-group-table path={path} theme={tokens} />;
+  return (
+    <clippy-token-group-table
+      actions-label="Acties"
+      copy-label="Kopieër"
+      example-label="Voorbeeld"
+      name-label="Naam"
+      path={path}
+      theme={tokens}
+      value-label="Waarde"
+    />
+  );
 };
