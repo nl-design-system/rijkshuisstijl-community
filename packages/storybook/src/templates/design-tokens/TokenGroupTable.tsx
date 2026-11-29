@@ -23,20 +23,22 @@ declare module 'react' {
   }
 }
 
-// clippy components need DTCG 2025 tokens: color strings upgraded to {colorSpace, components} objects, refs resolved via the `resolved-as` extension, and path-based subtypes (needed for dimension samples)
-const tokens = JSON.stringify(
-  addTokenSubTypeExtensions(resolveConfigRefs(upgradeLegacyTokens(structuredClone(dtcgTokens)))),
-);
-
 export interface TokenGroupTableProps {
   path: string;
+  tokens?: object;
 }
 
-export const TokenGroupTable = ({ path }: TokenGroupTableProps) => {
+export const extendTokens = (tokens: object) =>
+  addTokenSubTypeExtensions(resolveConfigRefs(upgradeLegacyTokens(structuredClone(tokens as any))));
+
+export const TokenGroupTable = ({ path, tokens = dtcgTokens }: TokenGroupTableProps) => {
   useEffect(() => {
     // Lit elements extend HTMLElement, so only load them in the browser (not during SSR)
     import('@nl-design-system-community/clippy-components/clippy-token-group-table');
   }, []);
+
+  // clippy components need DTCG 2025 tokens: color strings upgraded to {colorSpace, components} objects, refs resolved via the `resolved-as` extension, and path-based subtypes (needed for dimension samples)
+  const extendedTokens = extendTokens(tokens);
 
   return (
     <clippy-token-group-table
@@ -45,7 +47,7 @@ export const TokenGroupTable = ({ path }: TokenGroupTableProps) => {
       example-label="Voorbeeld"
       name-label="Naam"
       path={path}
-      theme={tokens}
+      theme={JSON.stringify(extendedTokens)}
       value-label="Waarde"
     />
   );
