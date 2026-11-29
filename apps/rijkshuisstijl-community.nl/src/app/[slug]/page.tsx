@@ -18,6 +18,7 @@ import {
 import SharedFooter from '@rijkshuisstijl-community/storybook/src/templates/shared/footer';
 import SharedHeader from '@rijkshuisstijl-community/storybook/src/templates/shared/header';
 import components, { ComponentData } from '@rijkshuisstijl-community/storybook/src/templates/componenten/transform';
+import { mapping as componentIllustration } from '@rijkshuisstijl-community/storybook/src/templates/componenten/ComponentIllustration';
 
 const allComponents = components.map((obj) => {
   return {
@@ -44,6 +45,8 @@ interface ComponentPageProps {
   component: ComponentData;
 }
 
+const slugify = (arg: string) => arg.toLowerCase().replaceAll(/\W+/g, '-');
+
 const ComponentPage = ({ component }: ComponentPageProps) => {
   const {
     slug: currentSlug,
@@ -59,6 +62,13 @@ const ComponentPage = ({ component }: ComponentPageProps) => {
     label: heading,
     current: slug === currentSlug,
   }));
+
+  const illustration =
+    Object.hasOwn(componentIllustration, component.heading) &&
+    componentIllustration[component.heading]({
+      title: component.heading,
+      labelId: `${slugify(component.heading)}-img-caption`,
+    });
 
   return (
     <>
@@ -78,12 +88,7 @@ const ComponentPage = ({ component }: ComponentPageProps) => {
             <Article>
               <Heading level={1}>{heading}</Heading>
               {description && <Paragraph purpose="lead">{description}</Paragraph>}
-              <dl>
-                <dt>NLDS Status:</dt>
-                <dd>{component.nlStatus}</dd>
-                <dt>Oorsprong:</dt>
-                <dd>{component.oorsprong}</dd>
-              </dl>
+              {illustration ? <>{illustration}</> : null}
               <ActionGroup direction="column">
                 {storybookURL && (
                   <ButtonLink appearance="secondary-action-button" href={storybookURL} target="_blank">
