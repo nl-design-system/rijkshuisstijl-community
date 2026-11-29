@@ -21,7 +21,13 @@
       --utrecht-link-focus-background-color: var(--rhc-navigation-bar-link-hover-background-color);
 
       background-color: var(--rhc-navigation-bar-link-hover-background-color);
+      color: var(--rhc-navigation-bar-link-hover-color);
     }
+  }
+
+  // In de navigatiebalk: geen afgeronde hoeken, net als de links en de andere knoppen in de balk.
+  .rhc-nav-bar & {
+    border-radius: 0;
   }
 
   // Mobiel: onderstreping i.p.v. achtergrond, zoals de andere menulinks.
