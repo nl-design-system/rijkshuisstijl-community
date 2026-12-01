@@ -737,8 +737,8 @@ importers:
   packages/components-css/library-css:
     dependencies:
       '@amsterdam/design-system-css':
-        specifier: 1.0.1
-        version: 1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1)
+        specifier: 3.1.0
+        version: 3.1.0(@amsterdam/design-system-assets@2.0.0)(@amsterdam/design-system-tokens@3.1.0)
       '@nl-design-system-candidate/button-css':
         specifier: 1.1.0
         version: 1.1.0
@@ -1226,8 +1226,8 @@ importers:
   packages/components-css/page-number-navigation-css:
     dependencies:
       '@amsterdam/design-system-css':
-        specifier: 1.0.1
-        version: 1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1)
+        specifier: 3.1.0
+        version: 3.1.0(@amsterdam/design-system-assets@2.0.0)(@amsterdam/design-system-tokens@3.1.0)
     devDependencies:
       '@rijkshuisstijl-community/build-utils-css':
         specifier: workspace:*
@@ -4585,7 +4585,7 @@ importers:
     dependencies:
       '@amsterdam/design-system-react':
         specifier: 1.1.0
-        version: 1.1.0(@amsterdam/design-system-css@1.0.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 1.1.0(@amsterdam/design-system-css@1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@nl-design-system-candidate/button-react':
         specifier: 1.1.0
         version: 1.1.0(@babel/runtime@7.29.15)(react@19.3.1)
@@ -6652,7 +6652,7 @@ importers:
     dependencies:
       '@amsterdam/design-system-react':
         specifier: 1.1.0
-        version: 1.1.0(@amsterdam/design-system-css@1.0.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 1.1.0(@amsterdam/design-system-css@1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@rijkshuisstijl-community/page-number-navigation-css':
         specifier: workspace:*
         version: link:../../components-css/page-number-navigation-css
@@ -8568,11 +8568,11 @@ importers:
   packages/storybook:
     dependencies:
       '@amsterdam/design-system-css':
-        specifier: 1.0.1
-        version: 1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1)
+        specifier: 3.1.0
+        version: 3.1.0(@amsterdam/design-system-assets@2.0.0)(@amsterdam/design-system-tokens@3.1.0)
       '@amsterdam/design-system-react':
         specifier: 1.1.0
-        version: 1.1.0(@amsterdam/design-system-css@1.0.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 1.1.0(@amsterdam/design-system-css@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@nl-design-system-candidate/code-block-css':
         specifier: 1.2.0
         version: 1.2.0
@@ -9071,6 +9071,9 @@ packages:
   '@amsterdam/design-system-assets@1.0.0':
     resolution: {integrity: sha512-OajcVs/wvJVds8i+OO8M2nCigzAlxlBMS2ljXMq5nXTUOWPv7LO7sC2p/S3L6yk7UcDABFwI6EQJdUfaU7HY+w==}
 
+  '@amsterdam/design-system-assets@2.0.0':
+    resolution: {integrity: sha512-+cc+m7LW7Fadjczk+U73qiN7EewiD0KrCH5XsriauM3PYEy8pNmJ0zHKBsWj4DlL/pP1t87AJq3o4O+I95orKQ==}
+
   '@amsterdam/design-system-assets@2.7.0':
     resolution: {integrity: sha512-O6vBpWhE6dl4hyeL9k//AkQyk1whRQtBU/2dLnS9dtiSr8pH5xZOnxYAJi0drMJUpntdKI82oXNnIvS6EnFF7Q==}
 
@@ -9079,6 +9082,12 @@ packages:
     peerDependencies:
       '@amsterdam/design-system-assets': 1.0.0
       '@amsterdam/design-system-tokens': 1.0.1
+
+  '@amsterdam/design-system-css@3.1.0':
+    resolution: {integrity: sha512-1EF0op5lEqGapz/ynrx9a32iGG6RqrzjIYJvQfT+RrRgby1gcxgwcHO3c603+rP7BHS72gCwmKbIGXaJnupflw==}
+    peerDependencies:
+      '@amsterdam/design-system-assets': 2.0.0
+      '@amsterdam/design-system-tokens': 3.1.0
 
   '@amsterdam/design-system-css@4.5.0':
     resolution: {integrity: sha512-FGomskU30LOJi0LyQVOdgJheRJ5meexyaXEfn0BiOrWuvZtueel+39fdaeLdbxtVq0dlUB8mnhAexcIcgCrG5Q==}
@@ -9101,6 +9110,9 @@ packages:
 
   '@amsterdam/design-system-tokens@1.0.1':
     resolution: {integrity: sha512-IPBs09ekJQF6ADYgMNp9rpgbKQTAqbug/HQDlIKJjRu3VWLPFX7X+MBFSsIXZYnkUZJtrOGpisRBYBC/WTZ+HA==}
+
+  '@amsterdam/design-system-tokens@3.1.0':
+    resolution: {integrity: sha512-9c/Gir7a5XAZld8m/eJnOnf1V/qRQbQcP62TWZyOUQNDb+ejkSuiBa3vrDzqZ2+++3zV1S0jS1Aie620HqSj2Q==}
 
   '@amsterdam/design-system-tokens@4.4.0':
     resolution: {integrity: sha512-RDNfSJ1SHFOJxipGezkGkSAhF1S/Pt83rBzShx0D6vGEhtO/AwHo87h/j+sw+PNyRhJ5UQsOs6UltXsJLKjKvg==}
@@ -21965,12 +21977,19 @@ snapshots:
 
   '@amsterdam/design-system-assets@1.0.0': {}
 
+  '@amsterdam/design-system-assets@2.0.0': {}
+
   '@amsterdam/design-system-assets@2.7.0': {}
 
   '@amsterdam/design-system-css@1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1)':
     dependencies:
       '@amsterdam/design-system-assets': 1.0.0
       '@amsterdam/design-system-tokens': 1.0.1
+
+  '@amsterdam/design-system-css@3.1.0(@amsterdam/design-system-assets@2.0.0)(@amsterdam/design-system-tokens@3.1.0)':
+    dependencies:
+      '@amsterdam/design-system-assets': 2.0.0
+      '@amsterdam/design-system-tokens': 3.1.0
 
   '@amsterdam/design-system-css@4.5.0(@amsterdam/design-system-assets@2.7.0)(@amsterdam/design-system-tokens@4.4.0)':
     dependencies:
@@ -21982,7 +22001,7 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@amsterdam/design-system-react@1.1.0(@amsterdam/design-system-css@1.0.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@amsterdam/design-system-react@1.1.0(@amsterdam/design-system-css@1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@amsterdam/design-system-css': 1.0.1(@amsterdam/design-system-assets@1.0.0)(@amsterdam/design-system-tokens@1.0.1)
       '@amsterdam/design-system-react-icons': 1.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -21991,7 +22010,18 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
+  '@amsterdam/design-system-react@1.1.0(@amsterdam/design-system-css@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@amsterdam/design-system-css': 3.1.0(@amsterdam/design-system-assets@2.0.0)(@amsterdam/design-system-tokens@3.1.0)
+      '@amsterdam/design-system-react-icons': 1.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@babel/runtime': 7.27.4
+      clsx: 2.1.1
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+
   '@amsterdam/design-system-tokens@1.0.1': {}
+
+  '@amsterdam/design-system-tokens@3.1.0': {}
 
   '@amsterdam/design-system-tokens@4.4.0': {}
 
