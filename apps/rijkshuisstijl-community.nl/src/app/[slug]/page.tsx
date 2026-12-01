@@ -18,6 +18,8 @@ import {
 import SharedFooter from '@rijkshuisstijl-community/storybook/src/templates/shared/footer';
 import SharedHeader from '@rijkshuisstijl-community/storybook/src/templates/shared/header';
 import components, { ComponentData } from '@rijkshuisstijl-community/storybook/src/templates/componenten/transform';
+import { TokenGroupTable } from '@rijkshuisstijl-community/storybook/src/templates/design-tokens/TokenGroupTable';
+import { ThemeSwitcher } from './ThemeSwitcher';
 
 const allComponents = components.map((obj) => {
   return {
@@ -53,12 +55,15 @@ const ComponentPage = ({ component }: ComponentPageProps) => {
     description,
     storybookURL,
     nldesignsystemURL,
+    designTokenDocs,
   } = component;
   const navigation = allComponents.map(({ slug, heading }) => ({
     href: `/${slug}`,
     label: heading,
     current: slug === currentSlug,
   }));
+
+  const designTokensPath = designTokenDocs?.path;
 
   return (
     <>
@@ -133,6 +138,15 @@ const ComponentPage = ({ component }: ComponentPageProps) => {
                   </details>
                 </>
               )}
+              {designTokensPath ? (
+                <>
+                  <Heading level={2} id="design-tokens">
+                    Design Tokens
+                  </Heading>
+                  <ThemeSwitcher />
+                  <TokenGroupTable path={designTokensPath} />
+                </>
+              ) : null}
             </Article>
           </PageBodyMain>
         </PageBodyContent>

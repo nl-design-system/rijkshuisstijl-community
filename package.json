@@ -92,7 +92,7 @@
     "prettier": "prettier --write .",
     "publish:changeset": "changeset publish",
     "start": "node_modules/http-server/bin packages/storybook/dist/",
-    "start:rhc-templates": "pnpm run --dir apps/rhc-templates dev",
+    "start:website": "pnpm run --dir apps/rijkshuisstijl-community.nl dev",
     "storybook": "npm-run-all --parallel watch:**",
     "prestorybook:react": "pnpm --filter @rijkshuisstijl-community/design-tokens run build:style-dictionary",
     "storybook:react": "npm-run-all --parallel storybook:react:*",

@@ -1,5 +1,9 @@
 import componentsInput, { type ComponentInput } from './componenten';
 
+export interface DesignTokenDocs {
+  path: string;
+}
+
 export type ComponentData = {
   id: string;
   storybookLabel: string;
@@ -15,6 +19,7 @@ export type ComponentData = {
   slug: string;
   storybookURL: string;
   nldesignsystemURL?: string;
+  designTokenDocs?: DesignTokenDocs;
 };
 
 const knownFrameworks: (keyof ComponentInput)[] = ['react', 'angular', 'twig', 'web component'];
@@ -161,6 +166,156 @@ const descriptions: Record<ComponentData['slug'], string> = {
   'youtube-video': 'YouTube-video met de bedieningselementen die YouTube zelf biedt.',
 };
 
+const designTokenDocs: { [index: string]: DesignTokenDocs } = {
+  accordion: {
+    path: 'utrecht.accordion',
+  },
+  'action-group': {
+    path: 'utrecht.action-group',
+  },
+  alert: {
+    path: 'utrecht.alert',
+  },
+  article: {
+    path: 'utrecht.article',
+  },
+  blockquote: {
+    path: 'utrecht.blockquote',
+  },
+  'breadcrumb-navigation': {
+    path: 'utrecht.breadcrumb-nav',
+  },
+  button: {
+    path: 'nl.button',
+  },
+  card: {
+    path: 'rhc.card',
+  },
+  'card-as-link': {
+    path: 'rhc.card-as-link',
+  },
+  checkbox: {
+    path: 'utrecht.checkbox',
+  },
+  'code-input-group': {
+    path: 'rhc.code-input-group',
+  },
+  'column-layout': {
+    path: 'utrecht.column-layout',
+  },
+  'data-badge': {
+    path: 'nl.data-badge',
+  },
+  'data-badge-button': {
+    path: 'utrecht.data-badge',
+  },
+  'data-summary': {
+    path: 'rhc.data-summary',
+  },
+  'dot-badge': {
+    path: 'rhc.dot-badge',
+  },
+  drawer: {
+    path: 'utrecht.drawer',
+  },
+  'expandable-checkbox-group': {
+    path: 'rhc.expandable-checkbox-group',
+  },
+  fieldset: {
+    path: 'utrecht.form-fieldset',
+  },
+  figure: {
+    path: 'utrecht.figure',
+  },
+  'file-input': {
+    path: 'rhc.file-input',
+  },
+  'form-field': {
+    path: 'utrecht.form-field',
+  },
+  heading: {
+    path: 'nl.heading',
+  },
+  hero: {
+    path: 'rhc.hero',
+  },
+  icon: {
+    path: 'utrecht.icon',
+  },
+  link: {
+    path: 'nl.link',
+  },
+  'link-list': {
+    path: 'utrecht.link-list',
+  },
+  'link-list-card': {
+    path: 'rhc.link-list-card',
+  },
+  logo: {
+    path: 'rhc.logo',
+  },
+  'message-list': {
+    path: 'rhc.message-list',
+  },
+  'navigation-bar': {
+    path: 'rhc.navigation-bar',
+  },
+  'navigation-list': {
+    path: 'rhc.navigation-list',
+  },
+  'number-badge': {
+    path: 'nl.number-badge',
+  },
+  'ordered-list': {
+    path: 'utrecht.ordered-list',
+  },
+  'page-header': {
+    path: 'rhc.page-header',
+  },
+  'page-footer': {
+    path: 'rhc.page-footer',
+  },
+  'page-number-navigation': {
+    path: 'ams.pagination',
+  },
+  paragraph: {
+    path: 'nl.paragraph',
+  },
+  'pre-heading': {
+    path: 'utrecht.pre-heading',
+  },
+  'radio-button': {
+    path: 'utrecht.radio-button',
+  },
+  select: {
+    path: 'utrecht.select',
+  },
+  separator: {
+    path: 'utrecht.separator',
+  },
+  'side-navigation': {
+    path: 'rhc.sidenav',
+  },
+  'skip-link': {
+    path: 'nl.skip-link',
+  },
+  table: {
+    path: 'utrecht.table',
+  },
+  'text-area': {
+    path: 'utrecht.textarea',
+  },
+  'text-input': {
+    path: 'utrecht.textbox',
+  },
+  toggletip: {
+    path: 'rhc.toggletip',
+  },
+  'unordered-list': {
+    path: 'utrecht.unordered-list',
+  },
+};
+
 const components: ComponentData[] = componentsInput.items
   .map((comp: ComponentInput) => ({
     ...comp,
@@ -184,6 +339,7 @@ const components: ComponentData[] = componentsInput.items
       ? `https://nldesignsystem.nl/${slugify(comp?.content?.title ?? '')}`
       : undefined,
     oorsprong: (comp.oorsprong ?? '').split(', '),
+    designTokenDocs: designTokenDocs[slugify(comp?.content?.title ?? '')],
   }))
   .sort((a, b) => a.heading.localeCompare(b.heading));
 

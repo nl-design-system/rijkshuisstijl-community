@@ -421,21 +421,27 @@ export default function Page() {
         <div className="rhc-page-section__content">
           <div className="rhc-page-footer__primary">
             <div className="rhc-grid">
-              <div className="rhc-grid__cell rhc-grid__cell-t-6 rhc-grid__cell-12 rhc-page-footer__tagline">
-                Rijkshuisstijl Community Design System
+              <div className="rhc-grid__cell rhc-grid__cell-t-6 rhc-grid__cell-12">
+                <div className="rhc-page-footer__tagline">Rijkshuisstijl Community Design System</div>
+                <div>
+                  Gebouwd met <Link href="https://nldesignsystem.nl/">NL Design System</Link>
+                </div>
               </div>
               <div className="rhc-grid__cell rhc-grid__cell-t-6 rhc-grid__cell-d-3">
                 <div style={headerlikeStyles}>Contact en meedoen</div>
                 <LinkList>
-                  <LinkListLink href="https://praatmee.codefor.nl/" icon={chevron} key="bla">
-                    Code for NL Slack
+                  <LinkListLink href="https://nldesignsystem.nl/slack" icon={chevron} key="bla">
+                    NL Design System Slack
+                  </LinkListLink>
+                  <LinkListLink href="https://nldesignsystem.nl/project/kernteam/" icon={chevron} key="bla">
+                    NL Design System kernteam
                   </LinkListLink>
                   <LinkListLink
                     href="https://nldesignsystem.nl/community/community-sprints/rijkshuisstijl-community/"
                     icon={chevron}
                     key="bla"
                   >
-                    Community Sprints
+                    Community Sprint
                   </LinkListLink>
                   <LinkListLink
                     href="https://github.com/nl-design-system/rijkshuisstijl-community/discussions/1505"
@@ -457,9 +463,6 @@ export default function Page() {
                     key="bla"
                   >
                     Bijdragers
-                  </LinkListLink>
-                  <LinkListLink href="https://nldesignsystem.nl/project/kernteam/" icon={chevron} key="bla">
-                    NL Design System kernteam
                   </LinkListLink>
                 </LinkList>
               </div>

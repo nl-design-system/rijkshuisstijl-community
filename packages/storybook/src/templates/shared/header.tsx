@@ -58,7 +58,7 @@ export function SharedHeader() {
           <SkipLink className="rhc-skip-link--visible-on-focus" href="#main" id="top">
             Ga naar hoofdinhoud
           </SkipLink>
-          <Logo organisation="Rijkshuisstijl Community">
+          <Logo organisation="Rijkshuisstijl Community" subtitle="NL Design System">
             <Icon className="dutch-map" icon="nederland-map" />
           </Logo>
           <NavBar>
