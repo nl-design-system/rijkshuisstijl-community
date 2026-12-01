@@ -57,6 +57,11 @@ $rhc-nav-bar-menu-padding-inline: var(--rhc-navigation-bar-menu-padding-inline, 
   font-family: var(--rhc-text-font-family-default, inherit);
   inline-size: 100%;
   position: relative;
+
+  // Knoppen in de balk hebben geen afgeronde hoeken, net als de links.
+  .rhc-language-navigation__trigger {
+    border-radius: 0;
+  }
 }
 
 // MENU --
@@ -163,6 +168,12 @@ $rhc-nav-bar-menu-padding-inline: var(--rhc-navigation-bar-menu-padding-inline, 
   &.rhc-link.nl-link:any-link {
     align-items: center;
     block-size: 100%;
+  }
+
+  // knoppen in de balk (menuknop, megamenu) krijgen geen afgeronde hoeken van de LinkButton,
+  // zodat hover-achtergrond en focusring gelijk zijn aan die van de links
+  &.utrecht-link-button {
+    border-radius: 0;
   }
 
   &:active {
