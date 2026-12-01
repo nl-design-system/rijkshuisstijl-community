@@ -114,9 +114,9 @@ $rhc-nav-bar-menu-padding-inline: var(--rhc-navigation-bar-menu-padding-inline, 
     &:popover-open {
       align-items: stretch;
       background: var(--rhc-navigation-bar-mega-menu-background-color);
-      block-size: fit-content;
+      block-size: auto;
       flex-direction: column;
-      inset-block-end: 0;
+      inset-block-end: auto;
       inset-inline: 0;
       max-block-size: stretch;
       overflow-y: auto;
@@ -319,9 +319,10 @@ $rhc-nav-bar-menu-padding-inline: var(--rhc-navigation-bar-menu-padding-inline, 
   @include popover-reset;
 
   @media #{$rhc-nav-bar-desktop} {
-    block-size: fit-content;
+    // geen `fit-content` + `inset-block-end: 0`: dat klapt in Safari 26 in tot een paar pixels
+    block-size: auto;
     inline-size: auto;
-    inset-block-end: 0;
+    inset-block-end: auto;
     inset-block-start: anchor(bottom);
     inset-inline-end: anchor(right);
     inset-inline-start: anchor(left);
