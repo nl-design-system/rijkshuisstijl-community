@@ -330,7 +330,6 @@ $rhc-nav-bar-menu-padding-inline: var(--rhc-navigation-bar-menu-padding-inline, 
   @include popover-reset;
 
   @media #{$rhc-nav-bar-desktop} {
-    // geen `fit-content` + `inset-block-end: 0`: dat klapt in Safari 26 in tot een paar pixels
     block-size: auto;
     inline-size: auto;
     inset-block-end: auto;
