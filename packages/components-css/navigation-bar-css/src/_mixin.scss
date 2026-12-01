@@ -57,6 +57,11 @@ $rhc-nav-bar-menu-padding-inline: var(--rhc-navigation-bar-menu-padding-inline, 
   font-family: var(--rhc-text-font-family-default, inherit);
   inline-size: 100%;
   position: relative;
+
+  // Knoppen in de balk hebben geen afgeronde hoeken, net als de links.
+  .rhc-language-navigation__trigger {
+    border-radius: 0;
+  }
 }
 
 // MENU --
