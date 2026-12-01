@@ -35,6 +35,13 @@ $rhc-nav-bar-menu-padding-inline: var(--rhc-navigation-bar-menu-padding-inline, 
   }
 }
 
+// Fallback voor browsers zonder `stretch`; de waarden zet de JS bij het openen.
+@mixin no-stretch {
+  @supports not (max-block-size: stretch) {
+    @content;
+  }
+}
+
 @mixin link-indicator($color) {
   box-shadow: inset 0 calc(-1 * var(--rhc-navigation-bar-border-block-end-width)) 0 0 $color;
 }
@@ -121,6 +128,10 @@ $rhc-nav-bar-menu-padding-inline: var(--rhc-navigation-bar-menu-padding-inline, 
       padding-block-end: var(--rhc-space-2xl);
       padding-inline: $rhc-nav-bar-menu-padding-inline;
       row-gap: var(--rhc-space-2xl);
+
+      @include no-stretch {
+        max-block-size: calc(100dvh - var(--rhc-nav-bar-fallback-top, 0px));
+      }
     }
   }
 }
@@ -328,6 +339,10 @@ $rhc-nav-bar-menu-padding-inline: var(--rhc-navigation-bar-menu-padding-inline, 
     max-block-size: stretch;
     overflow-y: auto;
     position-anchor: var(--rhc-nav-bar-anchor);
+
+    @include no-stretch {
+      max-block-size: calc(100dvh - var(--rhc-nav-bar-fallback-bottom, var(--rhc-navigation-bar-block-size)));
+    }
 
     @include no-anchor-positioning {
       inline-size: var(--rhc-nav-bar-fallback-width, 100%);

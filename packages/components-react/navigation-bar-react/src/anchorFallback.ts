@@ -5,9 +5,14 @@
 
 import type { ToggleEvent } from 'react';
 
-/** Zonder CSS anchor positioning: geef de popover de positie van de balk mee als custom properties. */
+const supportsAnchorAndStretch = () =>
+  typeof CSS !== 'undefined' &&
+  Boolean(CSS.supports?.('anchor-name: --a')) &&
+  Boolean(CSS.supports?.('max-block-size: stretch'));
+
+/** Zonder CSS anchor positioning of `stretch`: geef de popover de positie van de balk mee als custom properties. */
 export const setAnchorFallback = (event: ToggleEvent<HTMLElement>) => {
-  if (event.newState !== 'open' || (typeof CSS !== 'undefined' && CSS.supports?.('anchor-name: --a'))) {
+  if (event.newState !== 'open' || supportsAnchorAndStretch()) {
     return;
   }
 
