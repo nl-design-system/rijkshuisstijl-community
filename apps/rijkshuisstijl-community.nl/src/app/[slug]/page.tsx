@@ -20,6 +20,7 @@ import SharedHeader from '@rijkshuisstijl-community/storybook/src/templates/shar
 import components, { ComponentData } from '@rijkshuisstijl-community/storybook/src/templates/componenten/transform';
 import { TokenGroupTable } from '@rijkshuisstijl-community/storybook/src/templates/design-tokens/TokenGroupTable';
 import { ThemeSwitcher } from './ThemeSwitcher';
+import './page.css';
 
 const allComponents = components.map((obj) => {
   return {
@@ -68,45 +69,31 @@ const ComponentPage = ({ component }: ComponentPageProps) => {
   return (
     <>
       <SharedHeader />
-      <PageBodyContainer>
-        <PageBodyContent layout="side-nav">
+      <PageBodyContainer className="rhc-page-body-container">
+        <PageBodyContent className="rhc-page-body-content" layout="side-nav">
           <SideNav className="rhc-side-nav" heading="Submenu">
             <SideNavList>
               {navigation.map(({ href, label }) => (
-                <SideNavItem key={href}>
-                  <SideNavLink href={href}>{label}</SideNavLink>
+                <SideNavItem className="rhc-side-nav-item" key={href}>
+                  <SideNavLink className="rhc-side-nav-link" href={href}>
+                    {label}
+                  </SideNavLink>
                 </SideNavItem>
               ))}
             </SideNavList>
           </SideNav>
-          <PageBodyMain>
-            <Article>
-              <Heading level={1}>{heading}</Heading>
-              {description && <Paragraph purpose="lead">{description}</Paragraph>}
-              <dl>
-                <dt>NLDS Status:</dt>
-                <dd>{component.nlStatus}</dd>
-                <dt>Oorsprong:</dt>
-                <dd>{component.oorsprong}</dd>
-              </dl>
-              <ActionGroup direction="column">
-                {storybookURL && (
-                  <ButtonLink appearance="secondary-action-button" href={storybookURL} target="_blank">
-                    Bekijk {heading} in Storybook
-                  </ButtonLink>
-                )}
-                {figmaURL && (
-                  <ButtonLink appearance="secondary-action-button" href={figmaURL} target="_blank">
-                    Bekijk {heading} in Figma
-                  </ButtonLink>
-                )}
-                {nldesignsystemURL && (
-                  <ButtonLink appearance="secondary-action-button" href={nldesignsystemURL} target="_blank">
-                    Bekijk {heading} bij NL Design System
-                  </ButtonLink>
-                )}
-              </ActionGroup>
-              <Heading level={2} id="supported-techniques">
+          <PageBodyMain className="rhc-page-body-main">
+            <Article className="rhc-page-body-main-article">
+              <Heading className="page-body-main-heading" level={2}>
+                {heading}
+              </Heading>
+
+              {description && (
+                <Paragraph className="rhc-page-body-main-paragraph" purpose="lead">
+                  {description}
+                </Paragraph>
+              )}
+              <Heading className="page-body-main-heading" level={3} id="supported-techniques">
                 Ondersteunde technieken
               </Heading>
               <BadgeList
@@ -120,9 +107,36 @@ const ComponentPage = ({ component }: ComponentPageProps) => {
                   </DataBadge>
                 ))}
               </BadgeList>
+
+              <dl className="section">
+                <dt className="vraag">NLDS Status:</dt>
+                <dt>{component.nlStatus}</dt>
+                <dt className="vraag">Oorsprong:</dt>
+                <dt>{component.oorsprong}</dt>
+              </dl>
+
+              <ActionGroup className="action-group" direction="row">
+                Bekijk {heading} in:
+                {storybookURL && (
+                  <ButtonLink appearance="secondary-action-button" href={storybookURL} target="_blank">
+                    Storybook
+                  </ButtonLink>
+                )}
+                {figmaURL && (
+                  <ButtonLink appearance="secondary-action-button" href={figmaURL} target="_blank">
+                    Figma
+                  </ButtonLink>
+                )}
+                {nldesignsystemURL && (
+                  <ButtonLink appearance="secondary-action-button" href={nldesignsystemURL} target="_blank">
+                    NL Design System
+                  </ButtonLink>
+                )}
+              </ActionGroup>
+
               {figmaEmbedURL && (
                 <>
-                  <Heading level={2} id="figma">
+                  <Heading className="page-body-main-heading" level={3} id="figma">
                     Figma
                   </Heading>
                   <details>
@@ -140,7 +154,7 @@ const ComponentPage = ({ component }: ComponentPageProps) => {
               )}
               {designTokensPath ? (
                 <>
-                  <Heading level={2} id="design-tokens">
+                  <Heading className="page-body-main-heading" level={3} id="design-tokens">
                     Design Tokens
                   </Heading>
                   <ThemeSwitcher />
