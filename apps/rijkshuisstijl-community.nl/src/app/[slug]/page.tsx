@@ -20,6 +20,7 @@ import SharedHeader from '@rijkshuisstijl-community/storybook/src/templates/shar
 import components, { ComponentData } from '@rijkshuisstijl-community/storybook/src/templates/componenten/transform';
 import { TokenGroupTable } from '@rijkshuisstijl-community/storybook/src/templates/design-tokens/TokenGroupTable';
 import { ThemeSwitcher } from './ThemeSwitcher';
+import './page.css';
 
 const allComponents = components.map((obj) => {
   return {
@@ -79,7 +80,7 @@ const ComponentPage = ({ component }: ComponentPageProps) => {
               ))}
             </SideNavList>
           </SideNav>
-          <PageBodyMain>
+          <PageBodyMain className="test">
             <Article>
               <Heading level={1}>{heading}</Heading>
               {description && <Paragraph purpose="lead">{description}</Paragraph>}
