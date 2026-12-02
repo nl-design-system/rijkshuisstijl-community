@@ -77,7 +77,14 @@ export function SharedHeader() {
               ))}
             </NavBarEnd>
           </NavBar>
-          <Separator style={{ '--utrecht-space-around': 0 } as CSSProperties} />
+          <Separator
+            style={
+              {
+                '--utrecht-space-around': 0,
+                borderBlockColor: 'var(--basis-color-accent-1-bg-subtle)',
+              } as CSSProperties
+            }
+          />
         </div>
       </div>
     </PageHeader>
