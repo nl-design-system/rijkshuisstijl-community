@@ -26,10 +26,8 @@
  * Already came up a couple of times in the past, TODO: discuss.
  */
 
-.rhc-templates-main-content {
-  align-items: center;
-  display: flex;
-  justify-content: center;
+.rhc-page-section--main-content {
+  padding-block-end: var(--rhc-space-4xl);
 }
 
 .rhc-page-main-content {
@@ -61,6 +59,7 @@
   /* Overwrites the fixed sizing of the cards */
   --rhc-card-as-link-horizontal-max-block-size: unset;
   --rhc-card-as-link-inline-size: 100%;
+  --rhc-card-inline-size: 100%;
 
   /* Use the same gap as the column layout */
   --rhc-card-group-column-gap: var(--utrecht-column-layout-gap);
