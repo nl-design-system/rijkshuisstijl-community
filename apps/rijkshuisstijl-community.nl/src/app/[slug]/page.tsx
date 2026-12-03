@@ -87,7 +87,7 @@ const ComponentPage = ({ component }: ComponentPageProps) => {
           </SideNav>
           <PageBodyMain className="rhc-page-body-main">
             <Article className="rhc-page-body-main-article">
-              <div className="rhc-page-body-main-title-row">
+              <div className="rhc-page-body-main--section rhc-page-body-main--section-inverted">
                 <Heading className="page-body-main-heading" level={2}>
                   {heading}
                 </Heading>
@@ -97,85 +97,89 @@ const ComponentPage = ({ component }: ComponentPageProps) => {
                   role="group"
                 >
                   {component.nlStatus && (
-                    <DataBadge value={`NLDS Status: ${component.nlStatus}`}>
-                      NLDS Status: {component.nlStatus}
-                    </DataBadge>
+                    <>
+                      NLDS Status:
+                      <DataBadge value={`NLDS Status: ${component.nlStatus}`}>{component.nlStatus}</DataBadge>
+                    </>
                   )}
                   {component.oorsprong && (
-                    <DataBadge value={`Oorsprong: ${component.oorsprong}`}>Oorsprong: {component.oorsprong}</DataBadge>
+                    <>
+                      Oorsprong:
+                      <DataBadge value={`Oorsprong: ${component.oorsprong}`}>{component.oorsprong}</DataBadge>
+                    </>
                   )}
+                </BadgeList>
+                {description && (
+                  <Paragraph className="rhc-page-body-main-paragraph" purpose="lead">
+                    {description}
+                  </Paragraph>
+                )}
+                <IllustrationView heading={heading} slug={currentSlug} />
+                Ondersteunde technieken:
+                <BadgeList
+                  aria-label={`Ondersteunde technieken voor ${component.heading}`}
+                  className="rhc-templates-badgelist"
+                  role="group"
+                >
+                  {component.frameworks.map((framework) => (
+                    <DataBadge key={framework} value={framework}>
+                      {framework}
+                    </DataBadge>
+                  ))}
                 </BadgeList>
               </div>
 
-              {description && (
-                <Paragraph className="rhc-page-body-main-paragraph" purpose="lead">
-                  {description}
-                </Paragraph>
-              )}
+              <div className="rhc-page-body-main--section">
+                <ActionGroup className="action-group" direction="row">
+                  <span className="action-group-label">Bekijk {heading} in:</span>
+                  {storybookURL && (
+                    <Link href={storybookURL} target="_blank">
+                      Storybook
+                    </Link>
+                  )}
+                  {figmaURL && (
+                    <Link href={figmaURL} target="_blank">
+                      Figma
+                    </Link>
+                  )}
+                  {nldesignsystemURL && (
+                    <Link href={nldesignsystemURL} target="_blank">
+                      NL Design System
+                    </Link>
+                  )}
+                </ActionGroup>
 
-              <IllustrationView heading={heading} slug={currentSlug} />
-              <Heading className="page-body-main-heading" level={3} id="supported-techniques">
-                Ondersteunde technieken
-              </Heading>
-              <BadgeList
-                aria-label={`Ondersteunde technieken voor ${component.heading}`}
-                className="rhc-templates-badgelist"
-                role="group"
-              >
-                {component.frameworks.map((framework) => (
-                  <DataBadge key={framework} value={framework}>
-                    {framework}
-                  </DataBadge>
-                ))}
-              </BadgeList>
-              <Separator />
+                {figmaEmbedURL && (
+                  <>
+                    <Heading className="page-body-main-heading" level={3} id="figma">
+                      Figma
+                    </Heading>
+                    <details>
+                      <summary>Bekijk Figma in de pagina</summary>
+                      <iframe
+                        aria-label={`De component "${component.heading}" in Figma`}
+                        src={figmaEmbedURL}
+                        height="450px"
+                        width="100%"
+                        allowFullScreen
+                        frameBorder={0}
+                      ></iframe>
+                    </details>
+                  </>
+                )}
+              </div>
 
-              <ActionGroup className="action-group" direction="row">
-                <span className="action-group-label">Bekijk {heading} in:</span>
-                {storybookURL && (
-                  <Link href={storybookURL} target="_blank">
-                    Storybook
-                  </Link>
-                )}
-                {figmaURL && (
-                  <Link href={figmaURL} target="_blank">
-                    Figma
-                  </Link>
-                )}
-                {nldesignsystemURL && (
-                  <Link href={nldesignsystemURL} target="_blank">
-                    NL Design System
-                  </Link>
-                )}
-              </ActionGroup>
-
-              {figmaEmbedURL && (
-                <>
-                  <Heading className="page-body-main-heading" level={3} id="figma">
-                    Figma
-                  </Heading>
-                  <details>
-                    <summary>Bekijk Figma</summary>
-                    <iframe
-                      aria-label={`De component "${component.heading}" in Figma`}
-                      src={figmaEmbedURL}
-                      height="450px"
-                      width="100%"
-                      allowFullScreen
-                      frameBorder={0}
-                    ></iframe>
-                  </details>
-                </>
-              )}
-              {designTokensPath ? (
-                <>
-                  <Heading className="page-body-main-heading" level={3} id="design-tokens">
-                    Design Tokens
-                  </Heading>
-                  <ThemeSwitcher />
-                  <TokenGroupTable path={designTokensPath} />
-                </>
-              ) : null}
+              <div className="rhc-page-body-main--section">
+                {designTokensPath ? (
+                  <>
+                    <Heading className="page-body-main-heading" level={3} id="design-tokens">
+                      Design Tokens
+                    </Heading>
+                    <ThemeSwitcher />
+                    <TokenGroupTable path={designTokensPath} />
+                  </>
+                ) : null}
+              </div>
             </Article>
           </PageBodyMain>
         </PageBodyContent>
