@@ -32,9 +32,12 @@
   }
 
   .action-group {
+    align-items: center;
     column-gap: var(--rhc-space-xl);
-    font-weight: var(--rhc-text-font-weight-bold);
     padding-block: var(--basis-space-block-md);
+  }
+  .action-group-label {
+    font-weight: var(--rhc-text-font-weight-bold);
   }
 
   .rhc-templates-badgelist {
@@ -48,7 +51,7 @@
     align-items: center;
     display: flex;
     flex-wrap: wrap;
-    gap: var(--rhc-space-md, 1rem);
+    gap: var(--rhc-space-md);
   }
 
   .rhc-page-body-main-illustration {

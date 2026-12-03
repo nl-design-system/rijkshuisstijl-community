@@ -138,7 +138,7 @@ const ComponentPage = ({ component }: ComponentPageProps) => {
               <Separator />
 
               <ActionGroup className="action-group" direction="row">
-                Bekijk {heading} in:
+                <span className="action-group-label">Bekijk {heading} in:</span>
                 {storybookURL && (
                   <Link href={storybookURL} target="_blank">
                     Storybook
