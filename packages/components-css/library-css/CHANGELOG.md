@@ -1,5 +1,19 @@
 # @rijkshuisstijl-community/components-css
 
+## 20.0.0
+
+### Major Changes
+
+- 5e7ce59: `@amsterdam/design-system-css` gebumpt van 1.0.1 naar 3.1.0, als voorbereiding op het Modal Dialog-component. De geconsumeerde CSS verandert nauwelijks: `pagination.css` is identiek, alleen `visually-hidden.css` is licht gemoderniseerd.
+
+### Patch Changes
+
+- Updated dependencies [5e7ce59]
+- Updated dependencies [eabea01]
+  - @rijkshuisstijl-community/page-number-navigation-css@2.0.0
+  - @rijkshuisstijl-community/navigation-bar-css@2.0.2
+  - @rijkshuisstijl-community/language-navigation-css@1.2.1
+
 ## 19.0.1
 
 ### Patch Changes

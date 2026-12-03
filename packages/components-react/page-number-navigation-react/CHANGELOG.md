@@ -1,5 +1,12 @@
 # @rijkshuisstijl-community/page-number-navigation-react
 
+## 1.0.5
+
+### Patch Changes
+
+- Updated dependencies [5e7ce59]
+  - @rijkshuisstijl-community/page-number-navigation-css@2.0.0
+
 ## 1.0.4
 
 ### Patch Changes
