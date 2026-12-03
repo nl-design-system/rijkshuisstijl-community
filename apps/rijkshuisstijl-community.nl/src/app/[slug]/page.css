@@ -50,7 +50,14 @@
     gap: var(--rhc-space-md, 1rem);
   }
 
-  .rhc-page-body-main-title-row .page-body-main-heading {
-    margin-block: 0;
+  .rhc-page-body-main-illustration {
+    border: 1px solid var(--basis-color-border-default, #ccc);
+    border-radius: var(--basis-border-radius-md);
+  }
+
+  .rhc-page-body-main-illustration svg {
+    block-size: auto;
+    display: block;
+    inline-size: 100%;
   }
 }

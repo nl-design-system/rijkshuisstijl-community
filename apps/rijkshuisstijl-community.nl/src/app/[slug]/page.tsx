@@ -4,6 +4,7 @@ import {
   ButtonLink,
   Heading,
   Paragraph,
+  Separator,
   SideNav,
   SideNavItem,
   SideNavLink,
@@ -20,6 +21,7 @@ import SharedHeader from '@rijkshuisstijl-community/storybook/src/templates/shar
 import components, { ComponentData } from '@rijkshuisstijl-community/storybook/src/templates/componenten/transform';
 import { TokenGroupTable } from '@rijkshuisstijl-community/storybook/src/templates/design-tokens/TokenGroupTable';
 import { ThemeSwitcher } from './ThemeSwitcher';
+import { mapping as componentIllustration } from '@rijkshuisstijl-community/storybook/src/templates/componenten/ComponentIllustration';
 import './page.css';
 
 const allComponents = components.map((obj) => {
@@ -58,6 +60,14 @@ const ComponentPage = ({ component }: ComponentPageProps) => {
     nldesignsystemURL,
     designTokenDocs,
   } = component;
+
+  const illustration =
+    Object.hasOwn(componentIllustration, heading) &&
+    componentIllustration[heading]({
+      title: heading,
+      labelId: `${currentSlug}-img-caption`,
+    });
+
   const navigation = allComponents.map(({ slug, heading }) => ({
     href: `/${slug}`,
     label: heading,
@@ -109,6 +119,8 @@ const ComponentPage = ({ component }: ComponentPageProps) => {
                   {description}
                 </Paragraph>
               )}
+
+              {illustration && <div className="rhc-page-body-main-illustration">{illustration}</div>}
               <Heading className="page-body-main-heading" level={3} id="supported-techniques">
                 Ondersteunde technieken
               </Heading>
@@ -123,6 +135,7 @@ const ComponentPage = ({ component }: ComponentPageProps) => {
                   </DataBadge>
                 ))}
               </BadgeList>
+              <Separator />
 
               <ActionGroup className="action-group" direction="row">
                 Bekijk {heading} in:
