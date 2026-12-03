@@ -115,7 +115,7 @@ const ComponentPage = ({ component }: ComponentPageProps) => {
                   </Paragraph>
                 )}
                 <IllustrationView heading={heading} slug={currentSlug} />
-                Ondersteunde technieken:
+                <Paragraph className="rhc-page-body-main-paragraph">Ondersteunde technieken:</Paragraph>
                 <BadgeList
                   aria-label={`Ondersteunde technieken voor ${component.heading}`}
                   className="rhc-templates-badgelist"
