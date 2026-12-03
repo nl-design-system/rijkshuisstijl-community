@@ -84,9 +84,25 @@ const ComponentPage = ({ component }: ComponentPageProps) => {
           </SideNav>
           <PageBodyMain className="rhc-page-body-main">
             <Article className="rhc-page-body-main-article">
-              <Heading className="page-body-main-heading" level={2}>
-                {heading}
-              </Heading>
+              <div className="rhc-page-body-main-title-row">
+                <Heading className="page-body-main-heading" level={2}>
+                  {heading}
+                </Heading>
+                <BadgeList
+                  aria-label={`Status en oorsprong van ${heading}`}
+                  className="rhc-templates-badgelist"
+                  role="group"
+                >
+                  {component.nlStatus && (
+                    <DataBadge value={`NLDS Status: ${component.nlStatus}`}>
+                      NLDS Status: {component.nlStatus}
+                    </DataBadge>
+                  )}
+                  {component.oorsprong && (
+                    <DataBadge value={`Oorsprong: ${component.oorsprong}`}>Oorsprong: {component.oorsprong}</DataBadge>
+                  )}
+                </BadgeList>
+              </div>
 
               {description && (
                 <Paragraph className="rhc-page-body-main-paragraph" purpose="lead">
@@ -107,13 +123,6 @@ const ComponentPage = ({ component }: ComponentPageProps) => {
                   </DataBadge>
                 ))}
               </BadgeList>
-
-              <dl className="section">
-                <dt className="vraag">NLDS Status:</dt>
-                <dt>{component.nlStatus}</dt>
-                <dt className="vraag">Oorsprong:</dt>
-                <dt>{component.oorsprong}</dt>
-              </dl>
 
               <ActionGroup className="action-group" direction="row">
                 Bekijk {heading} in:
