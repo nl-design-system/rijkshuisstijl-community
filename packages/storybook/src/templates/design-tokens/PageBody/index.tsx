@@ -45,9 +45,9 @@ export const PageBodyContent = forwardRef(
 
 PageBodyContent.displayName = 'PageBodyContent';
 
-export const PageBodyMain = ({ children }: PropsWithChildren<{}>) => {
+export const PageBodyMain = ({ children, className }: PropsWithChildren<{ className?: string }>) => {
   return (
-    <main className="utrecht-page-body__landmark" id="main" tabIndex={-1}>
+    <main className={clsx('utrecht-page-body__landmark', className)} id="main" tabIndex={-1}>
       {children}
     </main>
   );
