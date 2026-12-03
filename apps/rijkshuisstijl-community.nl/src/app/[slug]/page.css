@@ -1,0 +1,67 @@
+/* stylelint-disable selector-class-pattern */
+
+.rhc-page-body-content {
+  --utrecht-page-body-content-padding-inline-start: var(--rhc-page-section-vi-large-padding-inline);
+  --utrecht-page-body-content-padding-inline-end: var(--rhc-page-section-vi-large-padding-inline);
+}
+
+.rhc-side-nav {
+  padding-block-start: var(--rhc-space-lg);
+}
+
+.rhc-side-nav-link {
+  --rhc-sidenav-link-padding-block-start: var(--basis-space-block-xs);
+  --rhc-sidenav-link-padding-block-end: var(--basis-space-block-xs);
+}
+
+.rhc-page-body-main {
+  flex-grow: 1;
+  font-family: var(--rhc-text-font-family-default);
+  padding-block: var(--basis-space-block-md);
+
+  .rhc-page-body-main-article {
+    --utrecht-article-max-inline-size: 100%;
+  }
+
+  .page-body-main-heading {
+    padding-block: var(--basis-space-block-lg);
+  }
+  .rhc-page-body-main-paragraph {
+    font-size: var(--basis-text-font-size-md);
+    padding-block: var(--basis-space-block-lg);
+  }
+
+  .action-group {
+    align-items: center;
+    column-gap: var(--rhc-space-xl);
+    padding-block: var(--basis-space-block-md);
+  }
+  .action-group-label {
+    font-weight: var(--rhc-text-font-weight-bold);
+  }
+
+  .rhc-templates-badgelist {
+    column-gap: var(--rhc-space-md);
+    display: flex;
+    flex-wrap: wrap;
+    padding-block: var(--basis-space-block-md);
+  }
+
+  .rhc-page-body-main-title-row {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--rhc-space-md);
+  }
+
+  .rhc-page-body-main-illustration {
+    border: 1px solid var(--basis-color-border-default, #ccc);
+    border-radius: var(--basis-border-radius-md);
+  }
+
+  .rhc-page-body-main-illustration svg {
+    block-size: auto;
+    display: block;
+    inline-size: 100%;
+  }
+}
