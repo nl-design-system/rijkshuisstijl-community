@@ -6,7 +6,7 @@
 }
 
 .rhc-side-nav {
-  padding-block-start: var(--rhc-space-md);
+  padding-block-start: var(--rhc-space-lg);
 }
 
 .rhc-side-nav-link {
@@ -33,7 +33,8 @@
 
   .action-group {
     column-gap: var(--rhc-space-xl);
-    font-weight: 700;
+    font-weight: var(--rhc-text-font-weight-bold);
+    padding-block: var(--basis-space-block-md);
   }
 
   .rhc-templates-badgelist {
