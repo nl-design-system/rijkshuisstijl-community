@@ -603,6 +603,21 @@ importers:
         specifier: 3.0.0
         version: 3.0.0
 
+  packages/components-css/document-css:
+    devDependencies:
+      '@rijkshuisstijl-community/build-utils-css':
+        specifier: workspace:*
+        version: link:../../build-utils-css
+      '@utrecht/document-css':
+        specifier: 1.5.1
+        version: 1.5.1
+      '@utrecht/focus-ring-css':
+        specifier: 2.3.1
+        version: 2.3.1
+      chokidar-cli:
+        specifier: 3.0.0
+        version: 3.0.0
+
   packages/components-css/dot-badge-css:
     devDependencies:
       '@rijkshuisstijl-community/build-utils-css':
@@ -803,6 +818,9 @@ importers:
       '@rijkshuisstijl-community/data-summary-css':
         specifier: workspace:*
         version: link:../data-summary-css
+      '@rijkshuisstijl-community/document-css':
+        specifier: workspace:*
+        version: link:../document-css
       '@rijkshuisstijl-community/dot-badge-css':
         specifier: workspace:*
         version: link:../dot-badge-css

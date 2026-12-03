@@ -24,6 +24,11 @@ import { StoryRootDecorator } from './StoryRootDecorator';
 
 const preview: Preview = {
   decorators: [
+    (Story) => (
+      <div className="rhc-document">
+        <Story />
+      </div>
+    ),
     withThemeByClassName({
       themes: {
         Lintblauw: 'lintblauw lintblauw--fluid',
