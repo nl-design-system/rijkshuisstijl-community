@@ -1,8 +1,10 @@
 'use client'; // TODO: move to lower level at which it is actually needed, instead of wrapping the whole file
 
 import {
+  ActionGroup,
+  Blockquote,
+  Button,
   Card,
-  ColumnLayout,
   Heading,
   Icon,
   Link,
@@ -28,50 +30,47 @@ export default function Page() {
     <>
       <SharedHeader />
       <SharedMainPageContent>
-        <RoundedCorner className="rhcnl-hero" position="end-end">
+        <RoundedCorner className="rhcnl-hero" position="end-end" size="lg">
           <Heading level={1}>Rijkshuisstijl Community</Heading>
-        </RoundedCorner>
-      </SharedMainPageContent>
-      <SharedMainPageContent>
-        <ColumnLayout>
           <Paragraph>
             De Rijkshuisstijl Community is een Open Source project van{' '}
             <Link href="https://www.nldesignsystem.nl/componenten/">NL Design System-componenten</Link> voor projecten
             die moeten voldoen aan de Rijkshuisstijl.
           </Paragraph>
-          <Paragraph>
+        </RoundedCorner>
+      </SharedMainPageContent>
+      <SharedMainPageContent className="rhcnl-intro__section">
+        <div className="rhcnl-intro">
+          <Blockquote className="rhcnl-intro__description">
             De community bestaat uit organisaties van de centrale overheid van Nederland en leveranciers die zijn
             ingehuurd voor het ontwikkelen van websites en apps. Doe jij ook mee?
-          </Paragraph>
-        </ColumnLayout>
-      </SharedMainPageContent>
-      <SharedMainPageContent>
-        <div className="rhc-card-as-link-group rhcnl-card-group">
-          <Card
-            description="Een uitgebreide bibliotheek van herbruikbare componenten. Platform-onafhankelijk met de nieuwe Rijkshuisstijl."
-            heading="Efficiënt"
-            headingLevel={2}
-          />
-          <Card
-            description="De community deelt regelmatig kennis, ervaring, updates en verbeteringen."
-            heading="Breed gedragen"
-            headingLevel={2}
-          />
-          <Card
-            description="Consistente gebruikservaring met herbruikbare voorbeeldpagina's"
-            heading="Gebruiksvriendelijk"
-            headingLevel={2}
-          />
+          </Blockquote>
+          <ActionGroup className="rhcnl-intro__action-group">
+            <Button purpose="primary">Storybook</Button>
+            <Button purpose="primary">Figma</Button>
+          </ActionGroup>
+          <div className="rhcnl-intro__card-group">
+            <Card
+              description="Een uitgebreide bibliotheek van herbruikbare componenten. Platform-onafhankelijk met de nieuwe Rijkshuisstijl."
+              heading="Efficiënt"
+              headingLevel={2}
+            />
+            <Card
+              description="De community deelt regelmatig kennis, ervaring, updates en verbeteringen."
+              heading="Breed gedragen"
+              headingLevel={2}
+            />
+          </div>
         </div>
       </SharedMainPageContent>
-      <SharedMainPageContent>
+      <SharedMainPageContent className="rhcnl-templates-spacing-1 rhcnl-praktijk__section">
         <Heading level={2}>In de praktijk</Heading>
         <Paragraph>
           Klaar om er direct van start te gaan? Hieronder vind je de README&apos;s van de beschikbare tools en
           frameworks. Voor een dieper begrip en uitgebreide documentatie verwijzen we je graag naar de &quot;lees en
           leer&quot; section.
         </Paragraph>
-        <div className="rhc-card-as-link-group rhcnl-card-group">
+        <div className="rhc-card-as-link-group rhcnl-praktijk__card-group">
           <Card
             heading="Aan de slag"
             headingLevel={3}
@@ -122,7 +121,7 @@ export default function Page() {
           />
         </div>
       </SharedMainPageContent>
-      <SharedMainPageContent>
+      <SharedMainPageContent className="rhcnl-templates-spacing-1 rhcnl-leer__section">
         <Heading level={2}>Lees en leer</Heading>
         <div className="rhc-card-as-link-group rhcnl-card-group">
           <Card

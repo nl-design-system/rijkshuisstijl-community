@@ -4,6 +4,55 @@
   background-color: var(--basis-color-accent-1-bg-subtle);
   padding-block: var(--basis-space-block-3xl);
   padding-inline: var(--basis-space-inline-3xl);
+  flex-direction: column;
+  display: flex;
+  gap: var(--rhc-size-lint);
+}
+
+.rhcnl-intro {
+  display: grid;
+  grid-template-areas:
+    "description usp"
+    "cta usp";
+  gap: var(--rhc-size-lint);
+}
+
+.rhcnl-intro__section {
+  padding-block-end: var(--basis-space-block-4xl);
+}
+
+.rhcnl-intro__description {
+  grid-area: description;
+  align-self: center;
+  font-style: italic;
+}
+.rhcnl-intro__card-group {
+  --rhc-card-background-color: var(--basis-color-accent-1-bg-subtle);
+
+  grid-area: usp;
+  display: flex;
+  flex-direction: column;
+  gap: var(--basis-space-block-xl);
+  justify-content: center;
+}
+
+.rhcnl-intro__action-group {
+  grid-area: cta;
+  align-self: center;
+  justify-content: space-around;
+}
+
+.rhcnl-praktijk__section {
+  padding-block-start: var(--basis-space-block-3xl);
+  background-color: var(--basis-color-accent-1-bg-subtle);
+}
+
+.rhcnl-praktijk__card-group {
+  --rhc-card-background-color: var(--rhc-color-wit);
+}
+
+.rhcnl-leer__section {
+  padding-block-start: var(--basis-space-block-3xl);
 }
 
 .rhcnl-card-group {
