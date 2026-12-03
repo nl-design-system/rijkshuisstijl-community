@@ -1,8 +1,8 @@
 import {
   ActionGroup,
   Article,
-  ButtonLink,
   Heading,
+  Link,
   Paragraph,
   Separator,
   SideNav,
@@ -140,19 +140,19 @@ const ComponentPage = ({ component }: ComponentPageProps) => {
               <ActionGroup className="action-group" direction="row">
                 Bekijk {heading} in:
                 {storybookURL && (
-                  <ButtonLink appearance="secondary-action-button" href={storybookURL} target="_blank">
+                  <Link href={storybookURL} target="_blank">
                     Storybook
-                  </ButtonLink>
+                  </Link>
                 )}
                 {figmaURL && (
-                  <ButtonLink appearance="secondary-action-button" href={figmaURL} target="_blank">
+                  <Link href={figmaURL} target="_blank">
                     Figma
-                  </ButtonLink>
+                  </Link>
                 )}
                 {nldesignsystemURL && (
-                  <ButtonLink appearance="secondary-action-button" href={nldesignsystemURL} target="_blank">
+                  <Link href={nldesignsystemURL} target="_blank">
                     NL Design System
-                  </ButtonLink>
+                  </Link>
                 )}
               </ActionGroup>
 
