@@ -63,7 +63,7 @@ export default function Page() {
           </div>
         </div>
       </SharedMainPageContent>
-      <SharedMainPageContent className="rhcnl-templates-spacing-1 rhcnl-praktijk__section">
+      <SharedMainPageContent className="rhcnl-templates-spacing-1 rhcnl-section__odd ">
         <Heading level={2}>In de praktijk</Heading>
         <Paragraph>
           Klaar om er direct van start te gaan? Hieronder vind je de README&apos;s van de beschikbare tools en
@@ -182,10 +182,10 @@ export default function Page() {
           />
         </div>
       </SharedMainPageContent>
-      <SharedMainPageContent>
+      <SharedMainPageContent className="rhcnl-templates-spacing-1 rhcnl-section__odd">
         <section className="rhc-templates-spacing-1">
           <Heading level={2}>Kom in contact</Heading>
-          <div className="rhc-card-as-link-group rhcnl-card-group">
+          <div className="rhc-card-as-link-group rhcnl-card-group__odd">
             <Card
               description="Volg en neem deel aan de slowchat van de huidige sprint op Code for NL Slack in #nl-design-system-developers"
               heading="Slack"
