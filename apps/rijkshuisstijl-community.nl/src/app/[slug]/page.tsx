@@ -4,7 +4,6 @@ import {
   Heading,
   Link,
   Paragraph,
-  Separator,
   SideNav,
   SideNavItem,
   SideNavLink,
