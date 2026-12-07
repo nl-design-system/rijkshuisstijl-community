@@ -1,39 +1,48 @@
-'use client'; // TODO: move to lower level at which it is actually needed, instead of wrapping the whole file
-
 import {
-  ActionGroup,
-  Button,
+  ButtonLink,
   Card,
   Heading,
+  Hero,
   Icon,
   Link,
   LinkList,
   LinkListLink,
   Paragraph,
-  RoundedCorner,
 } from '@rijkshuisstijl-community/components-react';
 import SharedHeader from '../shared/header';
 import SharedMainPageContent from '../shared/main-page-content';
 import './index.css';
 
-const headerlikeStyles = {
-  fontSize: '1.17em',
-  fontWeight: 700,
-  marginBlockEnd: '1em',
-};
-
 const chevron = <Icon icon="chevron-right" />;
+
+const repo = 'https://github.com/nl-design-system/rijkshuisstijl-community/blob/main';
+
+const stacks = [
+  { heading: 'Aan de slag', path: '/README.md' },
+  { heading: 'CSS', path: '/packages/components-css/library-css/README.md' },
+  { heading: 'React', path: '/packages/components-react/library-react/README.md' },
+  { heading: 'Web Components', path: '/packages/web-components/README.md' },
+  { heading: 'Angular', path: '/packages/components-angular/README.md' },
+  { heading: 'Twig', path: '/packages/components-twig/README.md' },
+  { heading: 'Design Tokens', path: '/proprietary/design-tokens/README.md' },
+];
 
 export default function Page() {
   return (
     <>
       <SharedHeader />
       <SharedMainPageContent>
-        <RoundedCorner className="rhcnl-hero" position="end-end" size="md">
-          <Heading level={1}>Rijkshuisstijl Community</Heading>
-        </RoundedCorner>
+        <Hero
+          imagePresentation
+          borderRadiusCorner="end-end"
+          className="rhcnl-hero-banner"
+          heading="Rijkshuisstijl Community"
+          headingLevel={1}
+          imageSrc="/placeholder.jpg"
+          subHeading="Open Source NL Design System-componenten voor de Rijkshuisstijl"
+        />
       </SharedMainPageContent>
-      <SharedMainPageContent className="rhcnl-intro__section">
+      <SharedMainPageContent className="rhcnl-section">
         <div className="rhcnl-intro">
           <div className="rhcnl-intro__description">
             <Paragraph purpose="lead">
@@ -41,152 +50,97 @@ export default function Page() {
               <Link href="https://www.nldesignsystem.nl/componenten/">NL Design System-componenten</Link> voor projecten
               die moeten voldoen aan de Rijkshuisstijl.
             </Paragraph>
-
             <Paragraph>
               De community bestaat uit organisaties van de centrale overheid van Nederland en leveranciers die zijn
-              ingehuurd voor het ontwikkelen van websites en apps. Doe jij ook mee?
+              ingehuurd voor het ontwikkelen van websites en apps. <Link href="#kom-in-contact">Doe jij ook mee?</Link>
             </Paragraph>
-            <ActionGroup className="rhcnl-intro__action-group">
-              <Button purpose="primary">Storybook</Button>
-              <Button purpose="primary">Figma</Button>
-              {/* <Card
-              heading="Storybook"
-              headingLevel={3}
-              href="https://github.com/nl-design-system/rijkshuisstijl-community/blob/main/proprietary/storybook/README.md"
-              title="Lees hoe je de Storybook van de Rijkshuisstijl Community kunt gebruiken"
-            />
-            <Card
-              heading="Figma"
-              headingLevel={3}
-              href="https://github.com/nl-design-system/rijkshuisstijl-community/blob/main/proprietary/design-tokens/README.md"
-              title="Lees hoe je de Design Tokens van de Rijkshuisstijl Community kunt gebruiken"
-            /> */}
-            </ActionGroup>
+            <div className="rhcnl-intro__actions">
+              <ButtonLink appearance="primary-action-button" href="https://rijkshuisstijl-community.vercel.app/">
+                Bekijk Storybook
+              </ButtonLink>
+              <ButtonLink
+                appearance="secondary-action-button"
+                href="https://www.figma.com/design/Q5Imc7Xi9KnBQhcYI3Hytj/NL-Design-System---Bibliotheek---Rijkshuisstijl-Community"
+              >
+                Open de Figma-bibliotheek
+              </ButtonLink>
+            </div>
           </div>
-          <div className="rhcnl-intro__card-group">
-            <Card
-              description="Een uitgebreide bibliotheek van herbruikbare componenten. Platform-onafhankelijk met de nieuwe Rijkshuisstijl."
-              heading="Efficiënt"
-              headingLevel={2}
-            />
-            <Card
-              description="De community deelt regelmatig kennis, ervaring, updates en verbeteringen."
-              heading="Breed gedragen"
-              headingLevel={2}
-            />
-          </div>
+          <ul className="rhcnl-intro__usps">
+            <li>
+              <Heading appearanceLevel={4} level={2}>
+                Efficiënt
+              </Heading>
+              <Paragraph>
+                Een uitgebreide bibliotheek van herbruikbare componenten. Platform-onafhankelijk met de nieuwe
+                Rijkshuisstijl.
+              </Paragraph>
+            </li>
+            <li>
+              <Heading appearanceLevel={4} level={2}>
+                Breed gedragen
+              </Heading>
+              <Paragraph>De community deelt regelmatig kennis, ervaring, updates en verbeteringen.</Paragraph>
+            </li>
+          </ul>
         </div>
       </SharedMainPageContent>
-      <SharedMainPageContent className="rhcnl-section__odd">
+      <SharedMainPageContent className="rhcnl-section rhcnl-section--odd">
         <div className="rhc-templates-spacing-1">
           <Heading level={2}>In de praktijk</Heading>
           <Paragraph>
-            Klaar om er direct van start te gaan? Hieronder vind je de README&apos;s van de beschikbare tools en
-            frameworks. Voor een dieper begrip en uitgebreide documentatie verwijzen we je graag naar de &quot;lees en
-            leer&quot; section.
+            Klaar om direct van start te gaan? Kies je framework en lees de README. Voor achtergrond en uitgebreide
+            documentatie, zie <Link href="#lees-en-leer">Lees en leer</Link>.
           </Paragraph>
-          <div className="rhc-card-as-link-group rhcnl-praktijk__card-group">
-            <Card
-              heading="Aan de slag"
-              headingLevel={3}
-              href="https://github.com/nl-design-system/rijkshuisstijl-community/blob/main/README.md"
-              title="Lees hoe je in het algemeen van start gaat met de Rijkshuisstijl Community"
-            />
-
-            <Card
-              heading="CSS"
-              headingLevel={3}
-              href="https://github.com/nl-design-system/rijkshuisstijl-community/blob/main/packages/components-css/library-css/README.md"
-              title="Lees hoe je enkel de CSS van de Rijkshuisstijl Community kunt gebruiken"
-            />
-            <Card
-              heading="React"
-              headingLevel={3}
-              href="https://github.com/nl-design-system/rijkshuisstijl-community/blob/main/packages/components-react/library-react/README.md"
-              title="Lees hoe je de React-componenten van de Rijkshuisstijl Community kunt gebruiken"
-            />
-            <Card
-              heading="Web Components"
-              headingLevel={3}
-              href="https://github.com/nl-design-system/rijkshuisstijl-community/blob/main/packages/web-components/README.md"
-              title="Lees hoe je de Web Components van de Rijkshuisstijl Community kunt gebruiken"
-            />
-            <Card
-              heading="Angular"
-              headingLevel={3}
-              href="https://github.com/nl-design-system/rijkshuisstijl-community/blob/main/packages/components-angular/README.md"
-              title="Lees hoe je de Angular-componenten van de Rijkshuisstijl Community kunt gebruiken"
-            />
-            <Card
-              heading="Twig"
-              headingLevel={3}
-              href="https://github.com/nl-design-system/rijkshuisstijl-community/blob/main/packages/components-twig/README.md"
-              title="Lees hoe je de Twig-componenten van de Rijkshuisstijl Community kunt gebruiken"
-            />
-            <Card
-              heading="Design Tokens"
-              headingLevel={3}
-              href="https://github.com/nl-design-system/rijkshuisstijl-community/blob/main/proprietary/design-tokens/README.md"
-              title="Lees hoe je de Design Tokens van de Rijkshuisstijl Community kunt gebruiken"
-            />
+          <div className="rhc-card-as-link-group">
+            {stacks.map(({ heading, path }) => (
+              <Card
+                heading={heading}
+                headingLevel={3}
+                href={`${repo}${path}`}
+                key={heading}
+                title={`Lees hoe je ${heading} van de Rijkshuisstijl Community gebruikt`}
+              />
+            ))}
           </div>
         </div>
       </SharedMainPageContent>
-      <SharedMainPageContent className="rhcnl-templates-spacing-1 rhcnl-leer__section">
+      <SharedMainPageContent className="rhcnl-section">
         <div className="rhc-templates-spacing-1">
-          <Heading level={2}>Lees en leer</Heading>
-          <div className="rhc-card-as-link-group rhcnl-card-group">
+          <Heading id="lees-en-leer" level={2}>
+            Lees en leer
+          </Heading>
+          <div className="rhc-card-as-link-group">
             <Card
-              description="Storybook is een overzicht van al onze componenten en templates in verschillende frameworks, handig voor zowel designers als developers om snel te zien hoe iets eruitziet en werkt."
-              heading="Rijkshuisstijl Community Storybook"
-              headingLevel={3}
-              href="https://rijkshuisstijl-community.vercel.app/"
-              title="Bekijk de Rijkshuisstijl Community Storybook"
-            />
-            <Card
-              description="Voor het inzichtelijker maken van designkeuzes, gebruiken we GitHub Discussions. Feedback op de hierin voorgestelde keuzes (ook bijv. een korte 'akkoord') is zeer welkom. Het delen van reeds zelfgemaakte designkeuzes wordt ook gewaardeerd."
-              heading="Rijkshuisstijl styling implementatie GitHub discussies"
-              headingLevel={3}
-              href="https://github.com/nl-design-system/rijkshuisstijl-community/discussions/1505"
-              title="Ga naar de Rijkshuisstijl styling implementatie GitHub discussies"
-            />
-            <Card
-              description="We werken toe naar één centrale JSON met design tokens, waarmee je eenvoudig componenten uit het NL Design System kunt stijlen volgens jouw Rijkshuisstijl-deelidentiteit."
-              heading="Design Tokens"
-              headingLevel={3}
-              href="https://www.nldesignsystem.nl/handboek/design-tokens/"
-              title="Lees alles over design tokens"
-            />
-            <Card
-              description="Mee designen aan het NL Design System of gebruik maken van bestaande Figma componenten? Als designer vind je hier alle documentatie die je nodig hebt."
+              description="Alles wat je als designer nodig hebt om mee te ontwerpen of bestaande Figma-componenten te gebruiken."
               heading="Designer Handboek"
               headingLevel={3}
               href="https://www.nldesignsystem.nl/handboek/designer/introductie/"
               title="Lees hoe je mee ontwerpt aan het NL Design System"
             />
             <Card
-              description="Mee ontwikkelen aan NL Design System of gebruik maken van bestaande componenten? Als developer vind je hier alle documentatie die je nodig hebt om te beginnen."
+              description="Alles wat je als developer nodig hebt om mee te bouwen of bestaande componenten te gebruiken."
               heading="Developer Handboek"
               headingLevel={3}
               href="https://www.nldesignsystem.nl/handboek/developer/introductie/"
-              title="Lees hoe je mee ontwikkelt aan het de Rijkshuisstijl Community"
+              title="Lees hoe je mee ontwikkelt aan het NL Design System"
             />
             <Card
-              description="Een duplicaat van de Voorbeeld bibliotheek van het NL Design System, waarin de design tokens van het RHC-project zijn toegepast. Deze setup maakt het mogelijk om stijlkeuzes te testen en inzichtelijk te maken. Door de design tokens via Token Studio in te laden, kun je tussen thema's schakelen en beoordelen of de stijl aansluit bij jouw organisatie."
-              heading="NL Design System Rijkshuisstijl Figma Bibliotheek"
+              description="Hoe je met design tokens NL Design System-componenten stijlt volgens jouw Rijkshuisstijl-deelidentiteit."
+              heading="Design Tokens"
               headingLevel={3}
-              href="https://www.figma.com/design/Q5Imc7Xi9KnBQhcYI3Hytj/NL-Design-System---Bibliotheek---Rijkshuisstijl-Community"
-              title="Bekijk de NL Design System Rijkshuisstijl Bibliotheek in Figma"
+              href="https://www.nldesignsystem.nl/handboek/design-tokens/"
+              title="Lees alles over design tokens"
             />
             <Card
-              description="Beide bibliotheken zijn gekoppeld aan dit Figma bestand met templates en patronen voor gehele pagina's. Bestaande overheidswebsites zijn nagebouwd met NLDS-componenten en RHC-tokens, om te toetsen of stijl en componenten aansluiten bij de praktijk."
-              heading="NL Design System Rijkshuisstijl Figma Templates"
+              description="Bestaande overheidswebsites nagebouwd met NL Design System-componenten en Rijkshuisstijl-tokens."
+              heading="Figma Templates"
               headingLevel={3}
               href="https://www.figma.com/design/H4hSqpPbvFMLklDZgswwgd/NL-Design-System---Templates---Rijkshuisstijl"
               title="Bekijk de Rijkshuisstijl Templates in Figma"
             />
             <Card
-              description="Met deze aanpak maken we de beste en meest bruikbare componenten, patronen en richtlijnen te maken. Elk nieuw onderdeel volgt het estafette model en beweegt zich in een samenwerking tussen het kernteam en de community van begin tot eind door dit model."
+              description="Hoe elk nieuw onderdeel samen met het kernteam en de community van idee tot component groeit."
               heading="Estafettemodel"
               headingLevel={3}
               href="https://www.nldesignsystem.nl/handboek/estafettemodel/"
@@ -195,19 +149,21 @@ export default function Page() {
           </div>
         </div>
       </SharedMainPageContent>
-      <SharedMainPageContent className="rhcnl-templates-spacing-1 rhcnl-section__odd">
+      <SharedMainPageContent className="rhcnl-section rhcnl-section--odd">
         <div className="rhc-templates-spacing-1">
-          <Heading level={2}>Kom in contact</Heading>
-          <div className="rhc-card-as-link-group rhcnl-card-group__odd">
+          <Heading id="kom-in-contact" level={2}>
+            Kom in contact
+          </Heading>
+          <div className="rhc-card-as-link-group">
             <Card
-              description="Volg en neem deel aan de slowchat van de huidige sprint op Code for NL Slack in #nl-design-system-developers"
+              description="Volg de slowchat van de huidige sprint in #nl-design-system-developers op Code for NL Slack."
               heading="Slack"
               headingLevel={3}
               href="https://praatmee.codefor.nl/"
               title="Volg en neem deel aan de slowchat van de huidige sprint op Slack"
             />
             <Card
-              description="Neem deel aan de Rijkshuisstijl styling discussies"
+              description="Denk mee over de Rijkshuisstijl-styling. Ook een korte 'akkoord' is welkom."
               heading="GitHub Discussies"
               headingLevel={3}
               href="https://github.com/nl-design-system/rijkshuisstijl-community/discussions/1505"
@@ -221,7 +177,7 @@ export default function Page() {
               title="Neem contact op met de contributors op GitHub"
             />
             <Card
-              description="Of neem contact op met het NL Design System kernteam."
+              description="Neem contact op met het NL Design System kernteam."
               heading="Kernteam"
               headingLevel={3}
               href="https://nldesignsystem.nl/project/kernteam/"
@@ -234,44 +190,16 @@ export default function Page() {
         <div className="rhc-page-section__content">
           <div className="rhc-page-footer__primary">
             <div className="rhc-grid">
-              <div className="rhc-grid__cell rhc-grid__cell-t-6 rhc-grid__cell-12">
+              <div className="rhc-grid__cell rhc-grid__cell-t-6 rhc-grid__cell-d-9">
                 <div className="rhc-page-footer__tagline">Rijkshuisstijl Community Design System</div>
                 <div>
                   Gebouwd met <Link href="https://nldesignsystem.nl/">NL Design System</Link>
                 </div>
               </div>
               <div className="rhc-grid__cell rhc-grid__cell-t-6 rhc-grid__cell-d-3">
-                <div style={headerlikeStyles}>Contact en meedoen</div>
-                <LinkList>
-                  <LinkListLink href="https://nldesignsystem.nl/slack" icon={chevron}>
-                    NL Design System Slack
-                  </LinkListLink>
-                  <LinkListLink href="https://nldesignsystem.nl/project/kernteam/" icon={chevron}>
-                    NL Design System kernteam
-                  </LinkListLink>
-
-                  <LinkListLink
-                    href="https://github.com/nl-design-system/rijkshuisstijl-community/discussions/1505"
-                    icon={chevron}
-                  >
-                    Styling discussies
-                  </LinkListLink>
-                  <LinkListLink
-                    href="https://github.com/nl-design-system/rijkshuisstijl-community/discussions/1733"
-                    icon={chevron}
-                  >
-                    Implementatiediscussies
-                  </LinkListLink>
-                  <LinkListLink
-                    href="https://github.com/nl-design-system/rijkshuisstijl-community/graphs/contributors"
-                    icon={chevron}
-                  >
-                    Bijdragers
-                  </LinkListLink>
-                </LinkList>
-              </div>
-              <div className="rhc-grid__cell rhc-grid__cell-t-6 rhc-grid__cell-d-3">
-                <div style={headerlikeStyles}>Technische links</div>
+                <Heading appearanceLevel={5} level={2}>
+                  Technische links
+                </Heading>
                 <LinkList>
                   <LinkListLink
                     href="https://www.figma.com/design/Q5Imc7Xi9KnBQhcYI3Hytj/NL-Design-System---Bibliotheek---Rijkshuisstijl-Community"
