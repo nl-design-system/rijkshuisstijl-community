@@ -10,10 +10,8 @@
 }
 
 .rhcnl-intro {
-  display: grid;
-  grid-template-areas:
-    "description usp"
-    "cta usp";
+  display: flex;
+  flex-wrap: wrap;
   gap: var(--rhc-size-lint);
 }
 
@@ -22,26 +20,23 @@
 }
 
 .rhcnl-intro__description {
-  grid-area: description;
+  flex: 2 1 32rem;
   align-self: center;
   font-style: italic;
+  display: flex;
+  flex-direction: column;
+  gap: var(--basis-space-block-3xl);
 }
 .rhcnl-intro__card-group {
   --rhc-card-background-color: var(--basis-color-accent-1-bg-subtle);
 
-  grid-area: usp;
+  flex: 1 1 16rem;
   display: flex;
   flex-direction: column;
   gap: var(--basis-space-block-xl);
   justify-content: center;
+  align-items: end;
 }
-
-.rhcnl-intro__action-group {
-  grid-area: cta;
-  align-self: center;
-  justify-content: space-around;
-}
-
 .rhcnl-section__odd {
   padding-block-start: var(--basis-space-block-3xl);
   background-color: var(--basis-color-accent-1-bg-subtle);
