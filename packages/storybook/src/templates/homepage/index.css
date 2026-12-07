@@ -1,0 +1,55 @@
+/* stylelint-disable order/properties-alphabetical-order */
+/* stylelint-disable selector-class-pattern */
+.rhcnl-hero {
+  background-color: var(--basis-color-accent-1-bg-subtle);
+  padding-block: var(--basis-space-block-3xl);
+  padding-inline: var(--basis-space-inline-3xl);
+  flex-direction: column;
+  display: flex;
+  gap: var(--rhc-size-lint);
+}
+
+.rhcnl-intro {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--rhc-size-lint);
+}
+
+.rhcnl-intro__section {
+  padding-block-end: var(--basis-space-block-4xl);
+}
+
+.rhcnl-intro__description {
+  flex: 2 1 32rem;
+  align-self: center;
+  font-style: italic;
+  display: flex;
+  flex-direction: column;
+  gap: var(--basis-space-block-3xl);
+}
+.rhcnl-intro__card-group {
+  --rhc-card-background-color: var(--basis-color-accent-1-bg-subtle);
+
+  flex: 1 1 16rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--basis-space-block-xl);
+  justify-content: center;
+  align-items: end;
+}
+.rhcnl-section__odd {
+  padding-block-start: var(--basis-space-block-3xl);
+  background-color: var(--basis-color-accent-1-bg-subtle);
+}
+
+.rhcnl-card-group__odd {
+  --rhc-card-background-color: var(--rhc-color-wit);
+}
+
+.rhcnl-leer__section {
+  padding-block-start: var(--basis-space-block-3xl);
+}
+
+.rhcnl-card-group {
+  --rhc-card-background-color: var(--basis-color-accent-1-bg-subtle);
+}
