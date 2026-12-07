@@ -1,12 +1,21 @@
 /* stylelint-disable order/properties-alphabetical-order */
 /* stylelint-disable selector-class-pattern */
-.rhcnl-hero {
-  background-color: var(--basis-color-accent-1-bg-subtle);
+.rhcnl-hero-banner .rhc-hero__image {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.rhcnl-section {
+  --rhc-card-background-color: var(--basis-color-accent-1-bg-subtle);
+
   padding-block: var(--basis-space-block-3xl);
-  padding-inline: var(--basis-space-inline-3xl);
-  flex-direction: column;
-  display: flex;
-  gap: var(--rhc-size-lint);
+}
+
+.rhcnl-section--odd {
+  --rhc-card-background-color: var(--rhc-color-wit);
+
+  background-color: var(--basis-color-accent-1-bg-subtle);
 }
 
 .rhcnl-intro {
@@ -15,41 +24,28 @@
   gap: var(--rhc-size-lint);
 }
 
-.rhcnl-intro__section {
-  padding-block-end: var(--basis-space-block-4xl);
-}
-
 .rhcnl-intro__description {
+  /* basis and grow share a 2:1 ratio, so columns stay 2fr/1fr until they wrap */
   flex: 2 1 32rem;
-  align-self: center;
-  font-style: italic;
   display: flex;
   flex-direction: column;
-  gap: var(--basis-space-block-3xl);
+  gap: var(--basis-space-block-xl);
 }
-.rhcnl-intro__card-group {
-  --rhc-card-background-color: var(--basis-color-accent-1-bg-subtle);
 
+.rhcnl-intro__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--basis-space-inline-md);
+}
+
+.rhcnl-intro__usps {
   flex: 1 1 16rem;
   display: flex;
   flex-direction: column;
   gap: var(--basis-space-block-xl);
-  justify-content: center;
-  align-items: end;
-}
-.rhcnl-section__odd {
-  padding-block-start: var(--basis-space-block-3xl);
-  background-color: var(--basis-color-accent-1-bg-subtle);
-}
-
-.rhcnl-card-group__odd {
-  --rhc-card-background-color: var(--rhc-color-wit);
-}
-
-.rhcnl-leer__section {
-  padding-block-start: var(--basis-space-block-3xl);
-}
-
-.rhcnl-card-group {
-  --rhc-card-background-color: var(--basis-color-accent-1-bg-subtle);
+  list-style: none;
+  margin: 0;
+  padding-block: 0;
+  padding-inline-start: var(--basis-space-inline-xl);
+  border-inline-start: var(--basis-border-width-md) solid var(--basis-color-accent-1-border-default);
 }
