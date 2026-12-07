@@ -1,19 +1,8 @@
-import {
-  ButtonLink,
-  Card,
-  Heading,
-  Hero,
-  Icon,
-  Link,
-  LinkList,
-  LinkListLink,
-  Paragraph,
-} from '@rijkshuisstijl-community/components-react';
+import { ButtonLink, Card, Heading, Hero, Link, Paragraph } from '@rijkshuisstijl-community/components-react';
+import SharedFooter from '../shared/footer';
 import SharedHeader from '../shared/header';
 import SharedMainPageContent from '../shared/main-page-content';
 import './index.css';
-
-const chevron = <Icon icon="chevron-right" />;
 
 const repo = 'https://github.com/nl-design-system/rijkshuisstijl-community/blob/main';
 
@@ -186,45 +175,7 @@ export default function Page() {
           </div>
         </div>
       </SharedMainPageContent>
-      <footer className="rhc-page-footer rhc-page-section">
-        <div className="rhc-page-section__content">
-          <div className="rhc-page-footer__primary">
-            <div className="rhc-grid">
-              <div className="rhc-grid__cell rhc-grid__cell-t-6 rhc-grid__cell-d-9">
-                <div className="rhc-page-footer__tagline">Rijkshuisstijl Community Design System</div>
-                <div>
-                  Gebouwd met <Link href="https://nldesignsystem.nl/">NL Design System</Link>
-                </div>
-              </div>
-              <div className="rhc-grid__cell rhc-grid__cell-t-6 rhc-grid__cell-d-3">
-                <Heading appearanceLevel={5} level={2}>
-                  Technische links
-                </Heading>
-                <LinkList>
-                  <LinkListLink
-                    href="https://www.figma.com/design/Q5Imc7Xi9KnBQhcYI3Hytj/NL-Design-System---Bibliotheek---Rijkshuisstijl-Community"
-                    icon={chevron}
-                  >
-                    Figma bibliotheek
-                  </LinkListLink>
-                  <LinkListLink
-                    href="https://www.figma.com/design/H4hSqpPbvFMLklDZgswwgd/NL-Design-System---Templates---Rijkshuisstijl"
-                    icon={chevron}
-                  >
-                    Figma templates
-                  </LinkListLink>
-                  <LinkListLink
-                    href="https://github.com/nl-design-system/rijkshuisstijl-community/blob/main/proprietary/design-tokens/README.md"
-                    icon={chevron}
-                  >
-                    Design tokens README
-                  </LinkListLink>
-                </LinkList>
-              </div>
-            </div>
-          </div>
-        </div>
-      </footer>
+      <SharedFooter />
     </>
   );
 }
