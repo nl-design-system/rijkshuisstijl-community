@@ -1,9 +1,12 @@
 import { PropsWithChildren } from 'react';
 
-export default function SharedMainPageContent({ children }: Readonly<PropsWithChildren<{}>>) {
+export default function SharedMainPageContent({
+  children,
+  className,
+}: Readonly<PropsWithChildren<{ className?: string }>>) {
   return (
-    <div className="rhc-templates-main-content">
-      <div className="rhc-templates-page-content">{children}</div>
+    <div className={`rhc-page-section rhc-page-section--main-content ${className || ''}`}>
+      <div className="rhc-page-section__content">{children}</div>
     </div>
   );
 }
