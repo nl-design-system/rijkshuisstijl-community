@@ -1,6 +1,5 @@
-import { Separator } from '@rijkshuisstijl-community/components-react';
+import OverheidNlFooter from './footer';
 import OverheidNlHeader from './header';
-import { FooterLinks3, FooterNavbarLinks } from '../shared/footer';
 import '@rijkshuisstijl-community/section-css/dist/index.css';
 import '@rijkshuisstijl-community/grid-css/dist/index.css';
 import './backdrop.css';
@@ -92,21 +91,7 @@ const OverheidNl = () => (
         </p>
       </div>
     </div>
-    <footer className="rhc-page-footer rhc-page-section">
-      <div className="rhc-page-section__content">
-        <div className="rhc-page-footer__primary">
-          <div className="rhc-grid">
-            <FooterLinks3 />
-          </div>
-        </div>
-        <div className="rhc-page-footer__separator">
-          <Separator />
-        </div>
-        <div className="rhc-page-footer__secondary">
-          <FooterNavbarLinks />
-        </div>
-      </div>
-    </footer>
+    <OverheidNlFooter />
   </>
 );
 
