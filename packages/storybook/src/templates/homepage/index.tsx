@@ -27,7 +27,7 @@ export default function Page() {
           className="rhcnl-hero-banner"
           heading="Rijkshuisstijl Community"
           headingLevel={1}
-          imageSrc="/placeholder.jpg"
+          imageSrc="/community-hero.jpg"
           subHeading="Open Source NL Design System-componenten voor de Rijkshuisstijl"
         />
       </SharedMainPageContent>
