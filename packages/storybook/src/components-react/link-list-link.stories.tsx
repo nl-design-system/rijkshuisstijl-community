@@ -59,6 +59,7 @@ export const Active: Story = {
 
 export const Focus: Story = {
   parameters: {
+    layout: 'padded',
     pseudo: { focus: true },
   },
   args: {},

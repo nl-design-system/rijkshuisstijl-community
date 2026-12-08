@@ -86,6 +86,7 @@ export const Hover: Story = {
 
 export const Focus: Story = {
   parameters: {
+    layout: 'padded',
     pseudo: { focus: true },
   },
 };
