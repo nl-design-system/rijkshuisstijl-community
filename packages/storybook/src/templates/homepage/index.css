@@ -1,6 +1,10 @@
 /* stylelint-disable order/properties-alphabetical-order */
 /* stylelint-disable selector-class-pattern */
-.rhcnl-hero-banner .rhc-hero__image {
+.rhcnl-hero-banner.rhc-hero {
+  aspect-ratio: 2 / 1;
+}
+
+.rhcnl-hero-banner.rhc-hero .rhc-hero__image {
   inline-size: 100%;
   block-size: 100%;
   object-fit: cover;
