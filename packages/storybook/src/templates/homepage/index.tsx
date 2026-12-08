@@ -79,7 +79,7 @@ export default function Page() {
           <Heading level={2}>In de praktijk</Heading>
           <Paragraph>
             Klaar om direct van start te gaan? Kies je framework en lees de README. Voor achtergrond en uitgebreide
-            documentatie, zie <Link href="#lees-en-leer">Lees en leer</Link>.
+            documentatie over de NL Design System, zie <Link href="#lees-en-leer">Lees en leer</Link>.
           </Paragraph>
           <div className="rhc-card-as-link-group">
             {stacks.map(({ heading, path }) => (
@@ -96,9 +96,50 @@ export default function Page() {
       </SharedMainPageContent>
       <SharedMainPageContent className="rhcnl-section">
         <div className="rhc-templates-spacing-1">
+          <Heading id="kom-in-contact" level={2}>
+            Kom in contact
+          </Heading>
+          <div className="rhc-card-as-link-group">
+            <Card
+              description="Volg de slowchat van de huidige sprint in #rijkshuisstijl-community op Code for NL Slack."
+              heading="Slack"
+              headingLevel={3}
+              href="https://praatmee.codefor.nl/"
+              title="Volg en neem deel aan de slowchat van de huidige sprint op Slack"
+            />
+            <Card
+              description="Denk mee over de Rijkshuisstijl-styling. Ook een korte 'akkoord' is welkom."
+              heading="GitHub Discussies"
+              headingLevel={3}
+              href="https://github.com/nl-design-system/rijkshuisstijl-community/discussions/1505"
+              title="Neem deel aan de Rijkshuisstijl styling discussies"
+            />
+            <Card
+              description="Neem contact op met de contributors op GitHub."
+              heading="GitHub Contributors"
+              headingLevel={3}
+              href="https://github.com/nl-design-system/rijkshuisstijl-community/graphs/contributors"
+              title="Neem contact op met de contributors op GitHub"
+            />
+            <Card
+              description="Neem contact op met het NL Design System kernteam."
+              heading="Kernteam"
+              headingLevel={3}
+              href="https://nldesignsystem.nl/project/kernteam/"
+              title="Neem contact op met het NL Design System kernteam"
+            />
+          </div>
+        </div>
+      </SharedMainPageContent>
+      <SharedMainPageContent className="rhcnl-section rhcnl-section--odd">
+        <div className="rhc-templates-spacing-1">
           <Heading id="lees-en-leer" level={2}>
             Lees en leer
           </Heading>
+          <Paragraph>
+            Handige documentatie en achtergrondinformatie over de NL Design System en hoe de Rijkshuisstijl community er
+            gebruik van maakt.
+          </Paragraph>
           <div className="rhc-card-as-link-group">
             <Card
               description="Alles wat je als designer nodig hebt om mee te ontwerpen of bestaande Figma-componenten te gebruiken."
@@ -134,43 +175,6 @@ export default function Page() {
               headingLevel={3}
               href="https://www.nldesignsystem.nl/handboek/estafettemodel/"
               title="Lees over het estafettemodel van NL Design System"
-            />
-          </div>
-        </div>
-      </SharedMainPageContent>
-      <SharedMainPageContent className="rhcnl-section rhcnl-section--odd">
-        <div className="rhc-templates-spacing-1">
-          <Heading id="kom-in-contact" level={2}>
-            Kom in contact
-          </Heading>
-          <div className="rhc-card-as-link-group">
-            <Card
-              description="Volg de slowchat van de huidige sprint in #nl-design-system-developers op Code for NL Slack."
-              heading="Slack"
-              headingLevel={3}
-              href="https://praatmee.codefor.nl/"
-              title="Volg en neem deel aan de slowchat van de huidige sprint op Slack"
-            />
-            <Card
-              description="Denk mee over de Rijkshuisstijl-styling. Ook een korte 'akkoord' is welkom."
-              heading="GitHub Discussies"
-              headingLevel={3}
-              href="https://github.com/nl-design-system/rijkshuisstijl-community/discussions/1505"
-              title="Neem deel aan de Rijkshuisstijl styling discussies"
-            />
-            <Card
-              description="Neem contact op met de contributors op GitHub."
-              heading="GitHub Contributors"
-              headingLevel={3}
-              href="https://github.com/nl-design-system/rijkshuisstijl-community/graphs/contributors"
-              title="Neem contact op met de contributors op GitHub"
-            />
-            <Card
-              description="Neem contact op met het NL Design System kernteam."
-              heading="Kernteam"
-              headingLevel={3}
-              href="https://nldesignsystem.nl/project/kernteam/"
-              title="Neem contact op met het NL Design System kernteam"
             />
           </div>
         </div>
