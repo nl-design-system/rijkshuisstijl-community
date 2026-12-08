@@ -4,39 +4,39 @@
 
 Consistente plek bovenaan elke pagina, vaak met een logo, navigation bar en zoekfunctie, taal switch.
 
-De component zelf voegt geen logo of navigatie toe: je geeft de inhoud mee als children, meestal een Logo en een of twee NavBar's.
+De component zelf voegt geen logo of navigatie toe: je geeft de inhoud mee als children, meestal een Logo en een of twee NavigationBar's.
 
 ## Anatomie
 
 De Page Header bestaat uit de volgende onderdelen:
 
 - **Header**: de `<header>` met de rhc-page-header-class, als buitenste wrapper.
-- **Children**: de inhoud die je zelf meegeeft, bijvoorbeeld een `Logo` en een of meerdere `NavBar`'s.
+- **Children**: de inhoud die je zelf meegeeft, bijvoorbeeld een `Logo` en een of meerdere `NavigationBar`'s.
 
 ## Gebruik
 
 ### Eenvoudig voorbeeld
 
 ```tsx
-import { Logo, NavBar, PageHeader } from '@rijkshuisstijl-community/components-react';
+import { Logo, NavigationBar, PageHeader } from '@rijkshuisstijl-community/components-react';
 
 <PageHeader>
   <div className="rhc-page-section">
     <div className="rhc-page-section__content">
       <Logo organisation="Organisatie" subtitle="Wat wij doen" />
-      <NavBar aria-label="Dataregister">
-        <NavBarStart>
-          <NavBarIdentity primary href="/">
+      <NavigationBar aria-label="Dataregister">
+        <NavigationBarStart>
+          <NavigationBarIdentity primary href="/">
             Dataregister
-          </NavBarIdentity>
-          <NavBarItem>
-            <NavBarLink href="/">Home</NavBarLink>
-          </NavBarItem>
-          <NavBarItem>
-            <NavBarLink href="/">Contact</NavBarLink>
-          </NavBarItem>
-        </NavBarStart>
-      </NavBar>
+          </NavigationBarIdentity>
+          <NavigationBarItem>
+            <NavigationBarLink href="/">Home</NavigationBarLink>
+          </NavigationBarItem>
+          <NavigationBarItem>
+            <NavigationBarLink href="/">Contact</NavigationBarLink>
+          </NavigationBarItem>
+        </NavigationBarStart>
+      </NavigationBar>
     </div>
   </div>
 </PageHeader>;
@@ -44,7 +44,7 @@ import { Logo, NavBar, PageHeader } from '@rijkshuisstijl-community/components-r
 
 ### Uitgebreid voorbeeld
 
-Voor een pagina met een megamenu en een tweede navigatiebalk geef je meerdere `NavBar`'s mee als `children`.
+Voor een pagina met een megamenu en een tweede navigatiebalk geef je meerdere `NavigationBar`'s mee als `children`.
 
 ```tsx
 import {
@@ -53,7 +53,7 @@ import {
   LinkList,
   LinkListLink,
   Logo,
-  NavBar,
+  NavigationBar,
   PageHeader,
 } from '@rijkshuisstijl-community/components-react';
 
@@ -63,16 +63,16 @@ import {
       <Logo organisation="Organisatie" subtitle="Wat wij doen">
         <Icon className="dutch-map" icon="nederland-map" />
       </Logo>
-      <NavBar aria-label="Overheid.nl">
-        <NavBarStart>
-          <NavBarIdentity primary href="/">
+      <NavigationBar aria-label="Overheid.nl">
+        <NavigationBarStart>
+          <NavigationBarIdentity primary href="/">
             Overheid.nl
-          </NavBarIdentity>
-          <NavBarMegaMenu>
-            <NavBarMegaMenuTrigger target="onderwerpen">Kies een onderwerp of dienst</NavBarMegaMenuTrigger>
-            <NavBarMegaMenuPanel id="onderwerpen">
-              <NavBarMegaMenuTagline>Ingang naar informatie en diensten van alle overheden</NavBarMegaMenuTagline>
-              <NavBarMegaMenuSeparator />
+          </NavigationBarIdentity>
+          <NavigationBarMegaMenu>
+            <NavigationBarMegaMenuTrigger target="onderwerpen">Kies een onderwerp of dienst</NavigationBarMegaMenuTrigger>
+            <NavigationBarMegaMenuPanel id="onderwerpen">
+              <NavigationBarMegaMenuTagline>Ingang naar informatie en diensten van alle overheden</NavigationBarMegaMenuTagline>
+              <NavigationBarMegaMenuSeparator />
               <div className="rhc-grid">
                 <div className="rhc-grid__cell rhc-grid__cell-d-3">
                   <Heading appearanceLevel={5} level={3}>
@@ -84,22 +84,22 @@ import {
                 </div>
               </div>
 
-              <NavBarMegaMenuClose target="onderwerpen" />
-            </NavBarMegaMenuPanel>
-          </NavBarMegaMenu>
-        </NavBarStart>
-      </NavBar>
-      <NavBar aria-label="Dataregister">
-        <NavBarStart>
-          <NavBarIdentity href="/">Dataregister</NavBarIdentity>
-          <NavBarItem>
-            <NavBarLink href="/">Data</NavBarLink>
-          </NavBarItem>
-          <NavBarItem>
-            <NavBarLink href="/">Impact</NavBarLink>
-          </NavBarItem>
-        </NavBarStart>
-      </NavBar>
+              <NavigationBarMegaMenuClose target="onderwerpen" />
+            </NavigationBarMegaMenuPanel>
+          </NavigationBarMegaMenu>
+        </NavigationBarStart>
+      </NavigationBar>
+      <NavigationBar aria-label="Dataregister">
+        <NavigationBarStart>
+          <NavigationBarIdentity href="/">Dataregister</NavigationBarIdentity>
+          <NavigationBarItem>
+            <NavigationBarLink href="/">Data</NavigationBarLink>
+          </NavigationBarItem>
+          <NavigationBarItem>
+            <NavigationBarLink href="/">Impact</NavigationBarLink>
+          </NavigationBarItem>
+        </NavigationBarStart>
+      </NavigationBar>
     </div>
   </div>
 </PageHeader>;

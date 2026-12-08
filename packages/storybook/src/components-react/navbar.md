@@ -2,49 +2,49 @@
 
 # Rijkshuisstijl Community Nav Bar component
 
-De Navigation Bar is de hoofdnavigatie van een pagina. De onderdelen, zoals `NavBarStart`, `NavBarItem` en `NavBarMegaMenu`, zijn losse exports. Zo werken ze zowel in client components als in React Server Components. De balk heeft twee kanten, `NavBarStart` en `NavBarEnd`. Wat je daarin plaatst bepaal je zelf.
+De Navigation Bar is de hoofdnavigatie van een pagina. De onderdelen, zoals `NavigationBarStart`, `NavigationBarItem` en `NavigationBarMegaMenu`, zijn losse exports. Zo werken ze zowel in client components als in React Server Components. De balk heeft twee kanten, `NavigationBarStart` en `NavigationBarEnd`. Wat je daarin plaatst bepaal je zelf.
 
 ## Anatomie
 
 ```tsx
-<NavBar>
-  <NavBarStart>
-    <NavBarIdentity />
-    <NavBarItem>
-      <NavBarLink href="/">Home</NavBarLink>
-    </NavBarItem>
-    <NavBarMegaMenu>
-      <NavBarMegaMenuTrigger target="onderwerpen">Kies een onderwerp of dienst</NavBarMegaMenuTrigger>
-      <NavBarMegaMenuPanel id="onderwerpen">
-        <NavBarMegaMenuTagline />
-        <NavBarMegaMenuSeparator />
-        <NavBarMegaMenuClose target="onderwerpen" />
-      </NavBarMegaMenuPanel>
-    </NavBarMegaMenu>
-  </NavBarStart>
-  <NavBarEnd>
-    <NavBarItem>
-      <NavBarLink href="/inloggen">Inloggen</NavBarLink>
-    </NavBarItem>
-  </NavBarEnd>
-</NavBar>
+<NavigationBar>
+  <NavigationBarStart>
+    <NavigationBarIdentity />
+    <NavigationBarItem>
+      <NavigationBarLink href="/">Home</NavigationBarLink>
+    </NavigationBarItem>
+    <NavigationBarMegaMenu>
+      <NavigationBarMegaMenuTrigger target="onderwerpen">Kies een onderwerp of dienst</NavigationBarMegaMenuTrigger>
+      <NavigationBarMegaMenuPanel id="onderwerpen">
+        <NavigationBarMegaMenuTagline />
+        <NavigationBarMegaMenuSeparator />
+        <NavigationBarMegaMenuClose target="onderwerpen" />
+      </NavigationBarMegaMenuPanel>
+    </NavigationBarMegaMenu>
+  </NavigationBarStart>
+  <NavigationBarEnd>
+    <NavigationBarItem>
+      <NavigationBarLink href="/inloggen">Inloggen</NavigationBarLink>
+    </NavigationBarItem>
+  </NavigationBarEnd>
+</NavigationBar>
 ```
 
-- **`NavBarStart`**: items aan het begin van de balk.
-- **`NavBarEnd`**: items aan het einde van de balk, bijvoorbeeld zoeken, inloggen of taalkeuze.
-- **`NavBarIdentity`**: de naam of titel van de site, meestal als eerste item in `NavBarStart`.
-- **`NavBarItem`**: een li die ook de inhoud kan behouden op de navbar op mobiel ipv in het menu.
-- **`NavBarLink`**: een link.
-- **`NavBarMegaMenu`**: een item met een `NavBarMegaMenuTrigger` die een `NavBarMegaMenuPanel` opent. Een `NavBarMegaMenuClose` in het paneel sluit het weer.
-- **Menuknop**: op smalle schermen klappen de items in achter een menuknop. Die voegt `NavBar` zelf toe.
+- **`NavigationBarStart`**: items aan het begin van de balk.
+- **`NavigationBarEnd`**: items aan het einde van de balk, bijvoorbeeld zoeken, inloggen of taalkeuze.
+- **`NavigationBarIdentity`**: de naam of titel van de site, meestal als eerste item in `NavigationBarStart`.
+- **`NavigationBarItem`**: een li die ook de inhoud kan behouden op de navbar op mobiel ipv in het menu.
+- **`NavigationBarLink`**: een link.
+- **`NavigationBarMegaMenu`**: een item met een `NavigationBarMegaMenuTrigger` die een `NavigationBarMegaMenuPanel` opent. Een `NavigationBarMegaMenuClose` in het paneel sluit het weer.
+- **Menuknop**: op smalle schermen klappen de items in achter een menuknop. Die voegt `NavigationBar` zelf toe.
 
-`NavBarStart` en `NavBarEnd` renderen een `<ul>`; de items renderen een `<li>`. Een eigen item, zoals de `LanguageNavigation`, zet je daarom in een `<NavBarItem>`.
+`NavigationBarStart` en `NavigationBarEnd` renderen een `<ul>`; de items renderen een `<li>`. Een eigen item, zoals de `LanguageNavigation`, zet je daarom in een `<NavigationBarItem>`.
 
 ### Smalle schermen
 
-Op smalle schermen toont de balk alleen de identity en de menuknop. De menuknop opent een paneel met alle andere items. De inhoud van een `NavBarMegaMenu` staat daar direct in het paneel; de knop van het megamenu wordt dan niet getoond.
+Op smalle schermen toont de balk alleen de identity en de menuknop. De menuknop opent een paneel met alle andere items. De inhoud van een `NavigationBarMegaMenu` staat daar direct in het paneel; de knop van het megamenu wordt dan niet getoond.
 
-Wil je een item ook op smalle schermen in de balk houden, geef het dan de prop `persistOnSmallViewport`. `NavBarIdentity` is standaard `persistent`, dit kan verborgen worden door `hideOnSmallViewport`.
+Wil je een item ook op smalle schermen in de balk houden, geef het dan de prop `persistOnSmallViewport`. `NavigationBarIdentity` is standaard `persistent`, dit kan verborgen worden door `hideOnSmallViewport`.
 
 Het menu en het megamenu gebruiken de native Popover API. Ze sluiten via de `Escape`-toets of door ernaast te klikken, en de focus gaat terug naar de knop. Daarnaast sluiten ze als de toetsenbordfocus het paneel verlaat, zodat de focus nooit achter een open paneel verdwijnt.
 
@@ -53,73 +53,73 @@ Het menu en het megamenu gebruiken de native Popover API. Ze sluiten via de `Esc
 ### Eenvoudig voorbeeld
 
 ```tsx
-import { NavBar, NavBarStart, NavBarItem, NavBarLink } from '@rijkshuisstijl-community/components-react';
+import { NavigationBar, NavigationBarStart, NavigationBarItem, NavigationBarLink } from '@rijkshuisstijl-community/components-react';
 
-<NavBar>
-  <NavBarStart>
-    <NavBarItem>
-      <NavBarLink href="/">Home</NavBarLink>
-    </NavBarItem>
-    <NavBarItem>
-      <NavBarLink href="/nieuws">Nieuws</NavBarLink>
-    </NavBarItem>
-    <NavBarItem>
-      <NavBarLink href="/contact">Contact</NavBarLink>
-    </NavBarItem>
-  </NavBarStart>
-</NavBar>;
+<NavigationBar>
+  <NavigationBarStart>
+    <NavigationBarItem>
+      <NavigationBarLink href="/">Home</NavigationBarLink>
+    </NavigationBarItem>
+    <NavigationBarItem>
+      <NavigationBarLink href="/nieuws">Nieuws</NavigationBarLink>
+    </NavigationBarItem>
+    <NavigationBarItem>
+      <NavigationBarLink href="/contact">Contact</NavigationBarLink>
+    </NavigationBarItem>
+  </NavigationBarStart>
+</NavigationBar>;
 ```
 
 ### Uitgebreid voorbeeld
 
-Gebruik `NavBarIdentity` voor de sitenaam, `currentPage` voor de huidige pagina, en `NavBarEnd` voor extra items zoals zoeken of inloggen.
+Gebruik `NavigationBarIdentity` voor de sitenaam, `currentPage` voor de huidige pagina, en `NavigationBarEnd` voor extra items zoals zoeken of inloggen.
 
 ```tsx
-import { Icon, NavBar, NavBarIdentity, NavBarItem, NavBarLink } from '@rijkshuisstijl-community/components-react';
+import { Icon, NavigationBar, NavigationBarIdentity, NavigationBarItem, NavigationBarLink } from '@rijkshuisstijl-community/components-react';
 
-<NavBar aria-label="Dataregister">
-  <NavBarStart>
-    <NavBarIdentity href="/">Dataregister</NavBarIdentity>
-    <NavBarItem>
-      <NavBarLink href="/">Home</NavBarLink>
-    </NavBarItem>
-    <NavBarItem>
-      <NavBarLink href="/nieuws">Nieuws</NavBarLink>
-    </NavBarItem>
-  </NavBarStart>
-  <NavBarEnd>
-    <NavBarItem>
-      <NavBarLink href="/zoeken" icon={<Icon icon="zoek" />}>
+<NavigationBar aria-label="Dataregister">
+  <NavigationBarStart>
+    <NavigationBarIdentity href="/">Dataregister</NavigationBarIdentity>
+    <NavigationBarItem>
+      <NavigationBarLink href="/">Home</NavigationBarLink>
+    </NavigationBarItem>
+    <NavigationBarItem>
+      <NavigationBarLink href="/nieuws">Nieuws</NavigationBarLink>
+    </NavigationBarItem>
+  </NavigationBarStart>
+  <NavigationBarEnd>
+    <NavigationBarItem>
+      <NavigationBarLink href="/zoeken" icon={<Icon icon="zoek" />}>
         Zoeken
-      </NavBarLink>
-    </NavBarItem>
-  </NavBarEnd>
-</NavBar>;
+      </NavigationBarLink>
+    </NavigationBarItem>
+  </NavigationBarEnd>
+</NavigationBar>;
 ```
 
 Gebruik een duidelijke `aria-label` die past bij de inhoud van elke balk, zeker als er meerdere balken op een pagina staan.
 
 ### Megamenu
 
-Plaats een `NavBarMegaMenu` in `NavBarStart` of `NavBarEnd`, met daarin een `NavBarMegaMenuTrigger` en een `NavBarMegaMenuPanel`. Op brede schermen opent de Trigger het paneel onder de balk; op smalle schermen zijn de Trigger en de `NavBarMegaMenuClose` verborgen en staat de inhoud van het paneel direct in het menu van de balk.
+Plaats een `NavigationBarMegaMenu` in `NavigationBarStart` of `NavigationBarEnd`, met daarin een `NavigationBarMegaMenuTrigger` en een `NavigationBarMegaMenuPanel`. Op brede schermen opent de Trigger het paneel onder de balk; op smalle schermen zijn de Trigger en de `NavigationBarMegaMenuClose` verborgen en staat de inhoud van het paneel direct in het menu van de balk.
 
-De onderdelen gebruiken de native Popover API en vinden elkaar via een id, net als `popovertarget` in HTML. Geef het `NavBarMegaMenuPanel` een unieke `id` en geef dezelfde waarde als `target` aan de `NavBarMegaMenuTrigger` en de `NavBarMegaMenuClose`. Waar je de `NavBarMegaMenuClose` in het paneel plaatst bepaal je zelf.
+De onderdelen gebruiken de native Popover API en vinden elkaar via een id, net als `popovertarget` in HTML. Geef het `NavigationBarMegaMenuPanel` een unieke `id` en geef dezelfde waarde als `target` aan de `NavigationBarMegaMenuTrigger` en de `NavigationBarMegaMenuClose`. Waar je de `NavigationBarMegaMenuClose` in het paneel plaatst bepaal je zelf.
 
-De inhoud van het menu bepaal je zelf. `NavBarMegaMenuTagline` en `NavBarMegaMenuSeparator` zijn er voor de introductietekst, maar de kolommen en links styling je zelf, bijvoorbeeld met `rhc-grid` en `LinkList`:
+De inhoud van het menu bepaal je zelf. `NavigationBarMegaMenuTagline` en `NavigationBarMegaMenuSeparator` zijn er voor de introductietekst, maar de kolommen en links styling je zelf, bijvoorbeeld met `rhc-grid` en `LinkList`:
 
 ```tsx
-import { Heading, LinkList, LinkListLink, NavBar } from '@rijkshuisstijl-community/components-react';
+import { Heading, LinkList, LinkListLink, NavigationBar } from '@rijkshuisstijl-community/components-react';
 
-<NavBar aria-label="Overheid.nl">
-  <NavBarStart>
-    <NavBarIdentity primary href="/">
+<NavigationBar aria-label="Overheid.nl">
+  <NavigationBarStart>
+    <NavigationBarIdentity primary href="/">
       Overheid.nl
-    </NavBarIdentity>
-    <NavBarMegaMenu>
-      <NavBarMegaMenuTrigger target="onderwerpen">Kies een onderwerp of dienst</NavBarMegaMenuTrigger>
-      <NavBarMegaMenuPanel id="onderwerpen">
-        <NavBarMegaMenuTagline>Ingang naar informatie en diensten van alle overheden</NavBarMegaMenuTagline>
-        <NavBarMegaMenuSeparator />
+    </NavigationBarIdentity>
+    <NavigationBarMegaMenu>
+      <NavigationBarMegaMenuTrigger target="onderwerpen">Kies een onderwerp of dienst</NavigationBarMegaMenuTrigger>
+      <NavigationBarMegaMenuPanel id="onderwerpen">
+        <NavigationBarMegaMenuTagline>Ingang naar informatie en diensten van alle overheden</NavigationBarMegaMenuTagline>
+        <NavigationBarMegaMenuSeparator />
         <div className="rhc-grid">
           <div className="rhc-grid__cell rhc-grid__cell-d-3">
             <Heading appearanceLevel={5} level={3}>
@@ -130,40 +130,40 @@ import { Heading, LinkList, LinkListLink, NavBar } from '@rijkshuisstijl-communi
             </LinkList>
           </div>
         </div>
-        <NavBarMegaMenuClose target="onderwerpen" />
-      </NavBarMegaMenuPanel>
-    </NavBarMegaMenu>
-  </NavBarStart>
-</NavBar>;
+        <NavigationBarMegaMenuClose target="onderwerpen" />
+      </NavigationBarMegaMenuPanel>
+    </NavigationBarMegaMenu>
+  </NavigationBarStart>
+</NavigationBar>;
 ```
 
 ## API Referentie
 
-### NavBar
+### NavigationBar
 
 | Prop          | Type      | Default            | Beschrijving                                           |
 | ------------- | --------- | ------------------ | ------------------------------------------------------ |
-| `children`    | ReactNode | -                  | `NavBarStart` en/of `NavBarEnd`.                       |
+| `children`    | ReactNode | -                  | `NavigationBarStart` en/of `NavigationBarEnd`.                       |
 | `aria-label`  | string    | `"Hoofdnavigatie"` | Toegankelijke naam van de navigatie.                   |
 | `toggleLabel` | string    | `"Menu"`           | Toegankelijke naam van de menuknop op smalle schermen. |
 | `className`   | string    | -                  | Extra CSS class names.                                 |
 
-### NavBarStart / NavBarEnd
+### NavigationBarStart / NavigationBarEnd
 
 Renderen een `<ul>` en accepteren alle attributen van een `<ul>`.
 
 | Prop        | Type      | Default | Beschrijving                                                    |
 | ----------- | --------- | ------- | --------------------------------------------------------------- |
-| `children`  | ReactNode | -       | `NavBarIdentity`, `NavBarItem`, `NavBarMegaMenu` of een `<li>`. |
+| `children`  | ReactNode | -       | `NavigationBarIdentity`, `NavigationBarItem`, `NavigationBarMegaMenu` of een `<li>`. |
 | `className` | string    | -       | Extra CSS class names.                                          |
 
-### NavBarItem
+### NavigationBarItem
 
 | Prop                     | Type    | Default | Beschrijving                                    |
 | ------------------------ | ------- | ------- | ----------------------------------------------- |
 | `persistOnSmallViewport` | boolean | `false` | Blijft op smalle schermen zichtbaar in de balk. |
 
-### NavBarLink
+### NavigationBarLink
 
 | Prop        | Type         | Default   | Beschrijving                                               |
 | ----------- | ------------ | --------- | ---------------------------------------------------------- |
@@ -176,7 +176,7 @@ Renderen een `<ul>` en accepteren alle attributen van een `<ul>`.
 | `className` | string       | -         | Extra CSS class names.                                     |
 | `target`    | string       | -         | Waar de link opent, bijvoorbeeld `_blank`.                 |
 
-### NavBarIdentity
+### NavigationBarIdentity
 
 | Prop                  | Type      | Default   | Beschrijving                            |
 | --------------------- | --------- | --------- | --------------------------------------- |
@@ -186,34 +186,34 @@ Renderen een `<ul>` en accepteren alle attributen van een `<ul>`.
 | `primary`             | boolean   | -         | Primary variant voor de hoofd navigatie |
 | `hideOnSmallViewport` | boolean   | `false`   | Wordt verborgen op smalle schermen.     |
 
-### NavBarMegaMenu
+### NavigationBarMegaMenu
 
 Rendert een `<li>` en accepteert alle attributen van een `<li>`. Bevat de `Trigger` en het `Panel`.
 
-### NavBarMegaMenuTrigger
+### NavigationBarMegaMenuTrigger
 
 | Prop       | Type      | Default   | Beschrijving                                                        |
 | ---------- | --------- | --------- | ------------------------------------------------------------------- |
-| `target`   | string    | verplicht | De `id` van het `NavBarMegaMenuPanel` dat opent.                    |
+| `target`   | string    | verplicht | De `id` van het `NavigationBarMegaMenuPanel` dat opent.                    |
 | `children` | ReactNode | -         | Tekst van de menuknop, bijvoorbeeld "Kies een onderwerp of dienst". |
 
-### NavBarMegaMenuPanel
+### NavigationBarMegaMenuPanel
 
 | Prop       | Type      | Default   | Beschrijving                                               |
 | ---------- | --------- | --------- | ---------------------------------------------------------- |
 | `id`       | string    | verplicht | Uniek id, waarnaar `target` van Trigger en Close verwijst. |
 | `children` | ReactNode | -         | De inhoud van het megamenu.                                |
 
-### NavBarMegaMenuClose
+### NavigationBarMegaMenuClose
 
 Een subtle `Button` die het paneel sluit. Alleen zichtbaar op brede schermen.
 
 | Prop       | Type      | Default           | Beschrijving                                     |
 | ---------- | --------- | ----------------- | ------------------------------------------------ |
-| `target`   | string    | verplicht         | De `id` van het `NavBarMegaMenuPanel` dat sluit. |
+| `target`   | string    | verplicht         | De `id` van het `NavigationBarMegaMenuPanel` dat sluit. |
 | `children` | ReactNode | kruis + "Sluiten" | Inhoud van de knop.                              |
 
-### NavBarMegaMenuTagline
+### NavigationBarMegaMenuTagline
 
 Optionele introductietekst boven de inhoud van het megamenu.
 
@@ -222,9 +222,9 @@ Optionele introductietekst boven de inhoud van het megamenu.
 | `children`  | ReactNode | -       | De introductietekst.   |
 | `className` | string    | -       | Extra CSS class names. |
 
-### NavBarMegaMenuSeparator
+### NavigationBarMegaMenuSeparator
 
-Scheidingslijn, bijvoorbeeld tussen de `NavBarMegaMenuTagline` en de rest van de inhoud.
+Scheidingslijn, bijvoorbeeld tussen de `NavigationBarMegaMenuTagline` en de rest van de inhoud.
 
 | Prop        | Type   | Default | Beschrijving           |
 | ----------- | ------ | ------- | ---------------------- |

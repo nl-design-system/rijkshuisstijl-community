@@ -9,43 +9,43 @@ import clsx from 'clsx';
 import { ComponentPropsWithRef, CSSProperties, HTMLAttributes, PropsWithChildren, useId } from 'react';
 import { setAnchorFallback } from './anchorFallback';
 import { hidePopoverOnBlur } from './hidePopoverOnBlur';
-export interface NavBarItemProps extends HTMLAttributes<HTMLLIElement> {
+export interface NavigationBarItemProps extends HTMLAttributes<HTMLLIElement> {
   /** Blijft op smalle schermen zichtbaar in de balk in plaats van in het menu. */
   persistOnSmallViewport?: boolean;
 }
 
-export const NavBarItem = ({ className, persistOnSmallViewport = false, ...restProps }: NavBarItemProps) => (
+export const NavigationBarItem = ({ className, persistOnSmallViewport = false, ...restProps }: NavigationBarItemProps) => (
   <li
     {...restProps}
     className={clsx('rhc-nav-bar__item', persistOnSmallViewport && 'rhc-nav-bar__item--persistent', className)}
   />
 );
 
-NavBarItem.displayName = 'NavBarItem';
+NavigationBarItem.displayName = 'NavigationBarItem';
 
-export type NavBarListProps = ComponentPropsWithRef<'ul'>;
+export type NavigationBarListProps = ComponentPropsWithRef<'ul'>;
 
 /** Items aan het begin van de balk. */
-export const NavBarStart = ({ className, ...restProps }: NavBarListProps) => (
+export const NavigationBarStart = ({ className, ...restProps }: NavigationBarListProps) => (
   <ul {...restProps} className={clsx('rhc-nav-bar__list', 'rhc-nav-bar__list--start', className)} />
 );
 
-NavBarStart.displayName = 'NavBarStart';
+NavigationBarStart.displayName = 'NavigationBarStart';
 
 /** Items aan het einde van de balk. */
-export const NavBarEnd = ({ className, ...restProps }: NavBarListProps) => (
+export const NavigationBarEnd = ({ className, ...restProps }: NavigationBarListProps) => (
   <ul {...restProps} className={clsx('rhc-nav-bar__list', 'rhc-nav-bar__list--end', className)} />
 );
 
-NavBarEnd.displayName = 'NavBarEnd';
+NavigationBarEnd.displayName = 'NavigationBarEnd';
 
-export interface NavBarProps extends ComponentPropsWithRef<'nav'> {
+export interface NavigationBarProps extends ComponentPropsWithRef<'nav'> {
   /** Toegankelijke naam van de menuknop op smalle schermen. */
   toggleLabel?: string;
 }
 
 /** Root component voor de navigatie balk, dit regelt ook de hamburger menu op kleine viewports */
-export const NavBar = ({
+export const NavigationBar = ({
   ref,
   children,
   className,
@@ -53,7 +53,7 @@ export const NavBar = ({
   style,
   'aria-label': ariaLabel = 'Hoofdnavigatie',
   ...restProps
-}: PropsWithChildren<NavBarProps>) => {
+}: PropsWithChildren<NavigationBarProps>) => {
   const id = `rhc-nav-bar-${useId().replaceAll(':', '')}`;
   const menuId = `${id}-menu`;
 
@@ -84,4 +84,4 @@ export const NavBar = ({
   );
 };
 
-NavBar.displayName = 'NavBar';
+NavigationBar.displayName = 'NavigationBar';
