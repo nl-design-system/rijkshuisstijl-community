@@ -69,13 +69,11 @@ export const Hover: Story = {
 
 export const Focus: Story = {
   parameters: {
-    layout: 'padded',
     pseudo: { focus: true },
   },
 };
 export const FocusVisible: Story = {
   parameters: {
-    layout: 'padded',
     pseudo: { focusVisible: true },
   },
 };
@@ -124,7 +122,6 @@ export const CheckedAndFocus: Story = {
     onChange: () => {},
   },
   parameters: {
-    layout: 'padded',
     pseudo: { focus: true },
   },
 };
@@ -135,7 +132,6 @@ export const CheckedAndFocusVisible: Story = {
     onChange: () => {},
   },
   parameters: {
-    layout: 'padded',
     pseudo: { focusVisible: true },
     controls: { exclude: ['appearance'] },
   },
@@ -178,7 +174,6 @@ export const IndeterminateAndFocus: Story = {
     indeterminate: true,
   },
   parameters: {
-    layout: 'padded',
     pseudo: { focus: true },
   },
 };
@@ -188,7 +183,6 @@ export const IndeterminateAndFocusVisible: Story = {
     indeterminate: true,
   },
   parameters: {
-    layout: 'padded',
     pseudo: { focusVisible: true, focus: true },
   },
 };

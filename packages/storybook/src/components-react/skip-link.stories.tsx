@@ -84,7 +84,6 @@ export const FocusVisible: Story = {
   },
   name: 'Focus visible',
   parameters: {
-    layout: 'padded',
     pseudo: { focus: true, focusVisible: true },
   },
 };
