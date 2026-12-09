@@ -1,11 +1,11 @@
 import {
   Icon,
   Logo,
-  NavBar,
-  NavBarEnd,
-  NavBarItem,
-  NavBarLink,
-  NavBarStart,
+  NavigationBar,
+  NavigationBarEnd,
+  NavigationBarItem,
+  NavigationBarLink,
+  NavigationBarStart,
   PageHeader,
 } from '@rijkshuisstijl-community/components-react/no-side-effects';
 import './Header.css';
@@ -16,30 +16,30 @@ export function Header() {
       <Logo organisation="Rijkshuisstijl Community" subtitle="bij NL Design System">
         <Icon icon="nederland-map" />
       </Logo>
-      <NavBar>
-        <NavBarStart>
-          <NavBarItem>
-            <NavBarLink href="/">Homepage</NavBarLink>
-          </NavBarItem>
-          <NavBarItem>
-            <NavBarLink href="/">Componenten</NavBarLink>
-          </NavBarItem>
-          <NavBarItem>
-            <NavBarLink href="/">Voorbeelden</NavBarLink>
-          </NavBarItem>
-        </NavBarStart>
-        <NavBarEnd>
-          <NavBarItem>
-            <NavBarLink href="/">Figma</NavBarLink>
-          </NavBarItem>
-          <NavBarItem>
-            <NavBarLink href="/">Github</NavBarLink>
-          </NavBarItem>
-          <NavBarItem>
-            <NavBarLink href="/">Storybook</NavBarLink>
-          </NavBarItem>
-        </NavBarEnd>
-      </NavBar>
+      <NavigationBar>
+        <NavigationBarStart>
+          <NavigationBarItem>
+            <NavigationBarLink href="/">Homepage</NavigationBarLink>
+          </NavigationBarItem>
+          <NavigationBarItem>
+            <NavigationBarLink href="/">Componenten</NavigationBarLink>
+          </NavigationBarItem>
+          <NavigationBarItem>
+            <NavigationBarLink href="/">Voorbeelden</NavigationBarLink>
+          </NavigationBarItem>
+        </NavigationBarStart>
+        <NavigationBarEnd>
+          <NavigationBarItem>
+            <NavigationBarLink href="/">Figma</NavigationBarLink>
+          </NavigationBarItem>
+          <NavigationBarItem>
+            <NavigationBarLink href="/">Github</NavigationBarLink>
+          </NavigationBarItem>
+          <NavigationBarItem>
+            <NavigationBarLink href="/">Storybook</NavigationBarLink>
+          </NavigationBarItem>
+        </NavigationBarEnd>
+      </NavigationBar>
     </PageHeader>
   );
 }

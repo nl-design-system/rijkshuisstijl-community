@@ -8,14 +8,14 @@ import { Link, LinkProps } from '@rijkshuisstijl-community/link-react/no-side-ef
 import clsx from 'clsx';
 import { PropsWithChildren, ReactElement } from 'react';
 
-export interface NavBarLinkProps extends LinkProps {
+export interface NavigationBarLinkProps extends LinkProps {
   icon?: ReactElement<IconProps>;
   iconEnd?: ReactElement<IconProps>;
   iconOnly?: boolean;
   current?: boolean;
 }
 
-export const NavBarLink = ({
+export const NavigationBarLink = ({
   children,
   className,
   current,
@@ -23,7 +23,7 @@ export const NavBarLink = ({
   iconEnd,
   iconOnly = false,
   ...restProps
-}: PropsWithChildren<NavBarLinkProps>) => (
+}: PropsWithChildren<NavigationBarLinkProps>) => (
   <Link aria-current={current ? 'page' : undefined} className={clsx('rhc-nav-bar__link', className)} {...restProps}>
     {icon}
     <span className={clsx('rhc-nav-bar__label', iconOnly && 'rhc-nav-bar__label--sr-only')}>{children}</span>
@@ -31,4 +31,4 @@ export const NavBarLink = ({
   </Link>
 );
 
-NavBarLink.displayName = 'NavBarLink';
+NavigationBarLink.displayName = 'NavigationBarLink';

@@ -2,8 +2,8 @@ import {
   Heading,
   LinkList,
   LinkListLink,
-  NavBarMegaMenuSeparator,
-  NavBarMegaMenuTagline,
+  NavigationBarMegaMenuSeparator,
+  NavigationBarMegaMenuTagline,
 } from '@rijkshuisstijl-community/components-react';
 
 const megamenuColumns = [
@@ -41,8 +41,8 @@ const megamenuColumns = [
 
 export default (
   <>
-    <NavBarMegaMenuTagline>Ingang naar informatie en diensten van alle overheden</NavBarMegaMenuTagline>
-    <NavBarMegaMenuSeparator />
+    <NavigationBarMegaMenuTagline>Ingang naar informatie en diensten van alle overheden</NavigationBarMegaMenuTagline>
+    <NavigationBarMegaMenuSeparator />
     <div className="rhc-grid">
       {megamenuColumns.map(({ id, heading, items }) => (
         <div className="rhc-grid__cell rhc-grid__cell-d-3" key={id}>

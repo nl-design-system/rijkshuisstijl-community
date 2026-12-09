@@ -3,11 +3,11 @@
 import {
   Icon,
   Logo,
-  NavBar,
-  NavBarEnd,
-  NavBarItem,
-  NavBarLink,
-  NavBarStart,
+  NavigationBar,
+  NavigationBarEnd,
+  NavigationBarItem,
+  NavigationBarLink,
+  NavigationBarStart,
   PageHeader,
   Separator,
   SkipLink,
@@ -61,22 +61,22 @@ export function SharedHeader() {
           <Logo organisation="Rijkshuisstijl Community" subtitle="NL Design System">
             <Icon className="dutch-map" icon="nederland-map" />
           </Logo>
-          <NavBar>
-            <NavBarStart>
+          <NavigationBar>
+            <NavigationBarStart>
               {items.map((item) => (
-                <NavBarItem key={item.label}>
-                  <NavBarLink {...item}>{item.label}</NavBarLink>
-                </NavBarItem>
+                <NavigationBarItem key={item.label}>
+                  <NavigationBarLink {...item}>{item.label}</NavigationBarLink>
+                </NavigationBarItem>
               ))}
-            </NavBarStart>
-            <NavBarEnd>
+            </NavigationBarStart>
+            <NavigationBarEnd>
               {endItems.map((item) => (
-                <NavBarItem key={item.label}>
-                  <NavBarLink {...item}>{item.label}</NavBarLink>
-                </NavBarItem>
+                <NavigationBarItem key={item.label}>
+                  <NavigationBarLink {...item}>{item.label}</NavigationBarLink>
+                </NavigationBarItem>
               ))}
-            </NavBarEnd>
-          </NavBar>
+            </NavigationBarEnd>
+          </NavigationBar>
           <Separator
             style={
               {
