@@ -80,13 +80,6 @@ export const Focus: Story = {
   },
 };
 export const FocusVisible: Story = {
-  decorators: [
-    (Story) => (
-      <div style={{ padding: '1rem' }}>
-        <Story />
-      </div>
-    ),
-  ],
   parameters: {
     pseudo: { focusVisible: true },
   },
@@ -184,13 +177,6 @@ export const IndeterminateAndHover: Story = {
 };
 
 export const IndeterminateAndFocus: Story = {
-  decorators: [
-    (Story) => (
-      <div style={{ padding: '1rem' }}>
-        <Story />
-      </div>
-    ),
-  ],
   args: {
     indeterminate: true,
   },
