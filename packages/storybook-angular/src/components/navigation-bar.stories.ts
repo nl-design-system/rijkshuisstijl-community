@@ -1,7 +1,7 @@
 import { type Meta, moduleMetadata, type StoryObj } from '@storybook/angular';
 import { provideTablerIcons, TablerIconComponent } from 'angular-tabler-icons';
 import { IconCalendarCheck, IconHome, IconSearch, IconTransfer, IconUser } from 'angular-tabler-icons/icons';
-import readme from './navbar.md';
+import readme from './navigation-bar.md';
 import {
   EndItemDirective,
   HeadingItemDirective,
@@ -12,7 +12,7 @@ import {
 
 const meta: Meta<NavbarComponent> = {
   title: 'Navigation Bar',
-  id: 'rhc-navbar',
+  id: 'rhc-navigation-bar',
   component: NavbarComponent,
   decorators: [
     moduleMetadata({
@@ -45,20 +45,20 @@ const meta: Meta<NavbarComponent> = {
   },
   render: ({ showEndItems }) => ({
     template: `
-    <rhc-navbar [showEndItems]=${showEndItems}>
-        <li rhc-navbar-item href="#">
+    <rhc-navigation-bar [showEndItems]=${showEndItems}>
+        <li rhc-navigation-bar-item href="#">
             Link
         </li>
-        <li rhc-navbar-item href="#">
+        <li rhc-navigation-bar-item href="#">
             Link
         </li>
-        <li rhc-navbar-item href="#">
+        <li rhc-navigation-bar-item href="#">
             Link
         </li>
-        <li rhc-navbar-item rhcEndItem href="#">
+        <li rhc-navigation-bar-item rhcEndItem href="#">
             Link
         </li>
-    </rhc-navbar>
+    </rhc-navigation-bar>
     `,
     props: {
       showEndItems,
@@ -73,32 +73,32 @@ export const Default: StoryObj<NavbarComponent> = {};
 export const WithIcons: StoryObj<NavbarComponent> = {
   render: () => ({
     template: `
-    <rhc-navbar>
-        <li rhc-navbar-item href="#">
+    <rhc-navigation-bar>
+        <li rhc-navigation-bar-item href="#">
             <rhc-icon>
               <i-tabler name="home"/>
             </rhc-icon>
             Link
         </li>
-        <li rhc-navbar-item href="#">
+        <li rhc-navigation-bar-item href="#">
             <rhc-icon>
               <i-tabler name="search"/>
             </rhc-icon>
             Link
         </li>
-        <li rhc-navbar-item href="#">
+        <li rhc-navigation-bar-item href="#">
             <rhc-icon>
               <i-tabler name="transfer"/>
             </rhc-icon>
             Link
         </li>
-        <li rhc-navbar-item href="#">
+        <li rhc-navigation-bar-item href="#">
             <rhc-icon>
               <i-tabler name="user"/>
             </rhc-icon>
             Link
         </li>
-    </rhc-navbar>
+    </rhc-navigation-bar>
     `,
     moduleMetadata: {
       imports: [IconComponent],
@@ -109,29 +109,29 @@ export const WithIcons: StoryObj<NavbarComponent> = {
 export const WithHeading: StoryObj<NavbarComponent> = {
   render: () => ({
     template: `
-    <rhc-navbar>
-        <li rhc-navbar-item rhcHeadingItem href="#">
+    <rhc-navigation-bar>
+        <li rhc-navigation-bar-item rhcHeadingItem href="#">
             Heading
         </li>
-        <li rhc-navbar-item href="#">
+        <li rhc-navigation-bar-item href="#">
             <rhc-icon>
               <i-tabler name="search"/>
             </rhc-icon>
             Link
         </li>
-        <li rhc-navbar-item href="#">
+        <li rhc-navigation-bar-item href="#">
             <rhc-icon>
               <i-tabler name="transfer"/>
             </rhc-icon>
             Link
         </li>
-        <li rhc-navbar-item href="#">
+        <li rhc-navigation-bar-item href="#">
             <rhc-icon>
               <i-tabler name="user"/>
             </rhc-icon>
             Link
         </li>
-    </rhc-navbar>
+    </rhc-navigation-bar>
     `,
     moduleMetadata: {
       imports: [IconComponent, HeadingItemDirective],
@@ -142,38 +142,38 @@ export const WithHeading: StoryObj<NavbarComponent> = {
 export const WithEndItems: StoryObj<NavbarComponent> = {
   render: () => ({
     template: `
-    <rhc-navbar [showEndItems]="true">
-        <li rhc-navbar-item href="#">
+    <rhc-navigation-bar [showEndItems]="true">
+        <li rhc-navigation-bar-item href="#">
             <rhc-icon>
               <i-tabler name="home"/>
             </rhc-icon>
             Link
         </li>
-        <li rhc-navbar-item href="#">
+        <li rhc-navigation-bar-item href="#">
             <rhc-icon>
               <i-tabler name="search"/>
             </rhc-icon>
             Link
         </li>
-        <li rhc-navbar-item href="#">
+        <li rhc-navigation-bar-item href="#">
             <rhc-icon>
               <i-tabler name="transfer"/>
             </rhc-icon>
             Link
         </li>
-        <li rhc-navbar-item rhcEndItem href="#">
+        <li rhc-navigation-bar-item rhcEndItem href="#">
             <rhc-icon>
               <i-tabler name="user"/>
             </rhc-icon>
             Link
         </li>
-        <li rhc-navbar-item rhcEndItem href="#">
+        <li rhc-navigation-bar-item rhcEndItem href="#">
             <rhc-icon>
               <i-tabler name="calendar-check"/>
             </rhc-icon>
             Link
         </li>
-    </rhc-navbar>
+    </rhc-navigation-bar>
     `,
     moduleMetadata: {
       imports: [IconComponent, HeadingItemDirective, EndItemDirective],

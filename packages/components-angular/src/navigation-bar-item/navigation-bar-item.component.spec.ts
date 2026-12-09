@@ -1,11 +1,11 @@
 import { Component } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { NavbarItemComponent } from './navbar-item.component';
+import { NavbarItemComponent } from './navigation-bar-item.component';
 import { IconComponent } from '../icon/icon.component';
 
 @Component({
   template: `
-    <li rhc-navbar-item href="#">
+    <li rhc-navigation-bar-item href="#">
       <rhc-icon>
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -59,7 +59,7 @@ describe('NavbarItemWithIconComponent', () => {
 });
 
 @Component({
-  template: ` <li rhc-navbar-item href="#">Link</li> `,
+  template: ` <li rhc-navigation-bar-item href="#">Link</li> `,
   imports: [NavbarItemComponent],
 })
 class NavbarItemWithoutIconComponent {}

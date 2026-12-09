@@ -1,7 +1,7 @@
 import { mergeMarkdown } from '@rijkshuisstijl-community/storybook-tooling/markdownUtils';
-import readme from './navbar.md?raw';
-import reactMeta from '../components-react/navbar.stories';
-import * as ReactStories from '../components-react/navbar.stories';
+import readme from './navigation-bar.md?raw';
+import reactMeta from '../components-react/navigation-bar.stories';
+import * as ReactStories from '../components-react/navigation-bar.stories';
 import { mergeCssMeta } from '../helpers/mergeCssMeta';
 
 const cssMeta = mergeCssMeta(reactMeta);
@@ -9,7 +9,7 @@ const cssMeta = mergeCssMeta(reactMeta);
 export default {
   ...cssMeta,
   title: 'Navigation Bar',
-  id: 'css-navbar',
+  id: 'css-navigation-bar',
   parameters: {
     ...cssMeta.parameters,
     docs: {

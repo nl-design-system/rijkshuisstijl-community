@@ -15,4 +15,4 @@ pnpm add @rijkshuisstijl-community/navigation-bar-css
 
 ## Gebruik
 
-Op de Storybook voor Navigation Bar CSS [<https://rijkshuisstijl-community.vercel.app/?path=/docs/css-navbar--docs>] staan voorbeelden voor het gebruik van dit component.
+Op de Storybook voor Navigation Bar CSS [<https://rijkshuisstijl-community.vercel.app/?path=/docs/css-navigation-bar--docs>] staan voorbeelden voor het gebruik van dit component.

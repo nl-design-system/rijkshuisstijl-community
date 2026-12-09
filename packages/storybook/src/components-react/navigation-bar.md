@@ -33,7 +33,7 @@ De Navigation Bar is de hoofdnavigatie van een pagina. De onderdelen, zoals `Nav
 - **`NavigationBarStart`**: items aan het begin van de balk.
 - **`NavigationBarEnd`**: items aan het einde van de balk, bijvoorbeeld zoeken, inloggen of taalkeuze.
 - **`NavigationBarIdentity`**: de naam of titel van de site, meestal als eerste item in `NavigationBarStart`.
-- **`NavigationBarItem`**: een li die ook de inhoud kan behouden op de navbar op mobiel ipv in het menu.
+- **`NavigationBarItem`**: een li die ook de inhoud kan behouden op de navigation-bar op mobiel ipv in het menu.
 - **`NavigationBarLink`**: een link.
 - **`NavigationBarMegaMenu`**: een item met een `NavigationBarMegaMenuTrigger` die een `NavigationBarMegaMenuPanel` opent. Een `NavigationBarMegaMenuClose` in het paneel sluit het weer.
 - **Menuknop**: op smalle schermen klappen de items in achter een menuknop. Die voegt `NavigationBar` zelf toe.
