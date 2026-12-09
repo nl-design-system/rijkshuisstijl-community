@@ -3,10 +3,12 @@
 .rhc-page-body-content {
   --utrecht-page-body-content-padding-inline-start: var(--rhc-page-section-vi-large-padding-inline);
   --utrecht-page-body-content-padding-inline-end: var(--rhc-page-section-vi-large-padding-inline);
+  --utrecht-page-body-content-max-inline-size: var(--rhc-page-section-max-inline-size);
 }
 
 .rhc-side-nav {
   padding-block-start: var(--rhc-space-lg);
+  padding-inline-end: var(--rhc-space-3xl);
 }
 
 .rhc-side-nav-link {
@@ -17,7 +19,6 @@
 .rhc-page-body-main {
   flex-grow: 1;
   font-family: var(--rhc-text-font-family-default);
-  padding-block: var(--basis-space-block-md);
 
   .rhc-page-body-main-article {
     --utrecht-article-max-inline-size: 100%;
@@ -41,6 +42,7 @@
   }
 
   .rhc-templates-badgelist {
+    align-items: baseline;
     column-gap: var(--rhc-space-md);
     display: flex;
     flex-wrap: wrap;
@@ -51,10 +53,23 @@
     align-items: center;
     display: flex;
     flex-wrap: wrap;
-    gap: var(--rhc-space-md);
+    gap: var(--rhc-space-lg);
+  }
+
+  .rhc-page-body-main--section {
+    padding: var(--rhc-space-lg) var(--rhc-space-5xl);
+  }
+
+  .rhc-page-body-main--section-inverted {
+    --utrecht-data-badge-background-color: var(--utrecht-page-body-content-background-color);
+    --utrecht-data-badge-font-weight: normal;
+
+    background-color: var(--basis-color-accent-1-bg-subtle);
+    border-radius: 0 0 var(--rhc-rounded-corner-md-border-radius) 0;
   }
 
   .rhc-page-body-main-illustration {
+    background-color: var(--utrecht-page-body-content-background-color);
     border: 1px solid var(--basis-color-border-default, #ccc);
     border-radius: var(--basis-border-radius-md);
   }
