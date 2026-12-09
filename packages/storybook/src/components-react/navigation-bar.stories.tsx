@@ -134,9 +134,13 @@ export const WithMegaMenu: Story = {
             Overheid.nl
           </NavigationBarIdentity>
           <NavigationBarMegaMenu>
-            <NavigationBarMegaMenuTrigger target="onderwerpen">Kies een onderwerp of dienst</NavigationBarMegaMenuTrigger>
+            <NavigationBarMegaMenuTrigger target="onderwerpen">
+              Kies een onderwerp of dienst
+            </NavigationBarMegaMenuTrigger>
             <NavigationBarMegaMenuPanel id="onderwerpen">
-              <NavigationBarMegaMenuTagline>Ingang naar informatie en diensten van alle overheden</NavigationBarMegaMenuTagline>
+              <NavigationBarMegaMenuTagline>
+                Ingang naar informatie en diensten van alle overheden
+              </NavigationBarMegaMenuTagline>
               <NavigationBarMegaMenuSeparator />
               <div className="rhc-grid">
                 <div className="rhc-grid__cell rhc-grid__cell-d-3">

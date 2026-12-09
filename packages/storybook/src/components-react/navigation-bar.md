@@ -53,7 +53,12 @@ Het menu en het megamenu gebruiken de native Popover API. Ze sluiten via de `Esc
 ### Eenvoudig voorbeeld
 
 ```tsx
-import { NavigationBar, NavigationBarStart, NavigationBarItem, NavigationBarLink } from '@rijkshuisstijl-community/components-react';
+import {
+  NavigationBar,
+  NavigationBarStart,
+  NavigationBarItem,
+  NavigationBarLink,
+} from '@rijkshuisstijl-community/components-react';
 
 <NavigationBar>
   <NavigationBarStart>
@@ -75,7 +80,13 @@ import { NavigationBar, NavigationBarStart, NavigationBarItem, NavigationBarLink
 Gebruik `NavigationBarIdentity` voor de sitenaam, `currentPage` voor de huidige pagina, en `NavigationBarEnd` voor extra items zoals zoeken of inloggen.
 
 ```tsx
-import { Icon, NavigationBar, NavigationBarIdentity, NavigationBarItem, NavigationBarLink } from '@rijkshuisstijl-community/components-react';
+import {
+  Icon,
+  NavigationBar,
+  NavigationBarIdentity,
+  NavigationBarItem,
+  NavigationBarLink,
+} from '@rijkshuisstijl-community/components-react';
 
 <NavigationBar aria-label="Dataregister">
   <NavigationBarStart>
@@ -118,7 +129,9 @@ import { Heading, LinkList, LinkListLink, NavigationBar } from '@rijkshuisstijl-
     <NavigationBarMegaMenu>
       <NavigationBarMegaMenuTrigger target="onderwerpen">Kies een onderwerp of dienst</NavigationBarMegaMenuTrigger>
       <NavigationBarMegaMenuPanel id="onderwerpen">
-        <NavigationBarMegaMenuTagline>Ingang naar informatie en diensten van alle overheden</NavigationBarMegaMenuTagline>
+        <NavigationBarMegaMenuTagline>
+          Ingang naar informatie en diensten van alle overheden
+        </NavigationBarMegaMenuTagline>
         <NavigationBarMegaMenuSeparator />
         <div className="rhc-grid">
           <div className="rhc-grid__cell rhc-grid__cell-d-3">
@@ -143,7 +156,7 @@ import { Heading, LinkList, LinkListLink, NavigationBar } from '@rijkshuisstijl-
 
 | Prop          | Type      | Default            | Beschrijving                                           |
 | ------------- | --------- | ------------------ | ------------------------------------------------------ |
-| `children`    | ReactNode | -                  | `NavigationBarStart` en/of `NavigationBarEnd`.                       |
+| `children`    | ReactNode | -                  | `NavigationBarStart` en/of `NavigationBarEnd`.         |
 | `aria-label`  | string    | `"Hoofdnavigatie"` | Toegankelijke naam van de navigatie.                   |
 | `toggleLabel` | string    | `"Menu"`           | Toegankelijke naam van de menuknop op smalle schermen. |
 | `className`   | string    | -                  | Extra CSS class names.                                 |
@@ -152,10 +165,10 @@ import { Heading, LinkList, LinkListLink, NavigationBar } from '@rijkshuisstijl-
 
 Renderen een `<ul>` en accepteren alle attributen van een `<ul>`.
 
-| Prop        | Type      | Default | Beschrijving                                                    |
-| ----------- | --------- | ------- | --------------------------------------------------------------- |
+| Prop        | Type      | Default | Beschrijving                                                                         |
+| ----------- | --------- | ------- | ------------------------------------------------------------------------------------ |
 | `children`  | ReactNode | -       | `NavigationBarIdentity`, `NavigationBarItem`, `NavigationBarMegaMenu` of een `<li>`. |
-| `className` | string    | -       | Extra CSS class names.                                          |
+| `className` | string    | -       | Extra CSS class names.                                                               |
 
 ### NavigationBarItem
 
@@ -194,7 +207,7 @@ Rendert een `<li>` en accepteert alle attributen van een `<li>`. Bevat de `Trigg
 
 | Prop       | Type      | Default   | Beschrijving                                                        |
 | ---------- | --------- | --------- | ------------------------------------------------------------------- |
-| `target`   | string    | verplicht | De `id` van het `NavigationBarMegaMenuPanel` dat opent.                    |
+| `target`   | string    | verplicht | De `id` van het `NavigationBarMegaMenuPanel` dat opent.             |
 | `children` | ReactNode | -         | Tekst van de menuknop, bijvoorbeeld "Kies een onderwerp of dienst". |
 
 ### NavigationBarMegaMenuPanel
@@ -208,10 +221,10 @@ Rendert een `<li>` en accepteert alle attributen van een `<li>`. Bevat de `Trigg
 
 Een subtle `Button` die het paneel sluit. Alleen zichtbaar op brede schermen.
 
-| Prop       | Type      | Default           | Beschrijving                                     |
-| ---------- | --------- | ----------------- | ------------------------------------------------ |
+| Prop       | Type      | Default           | Beschrijving                                            |
+| ---------- | --------- | ----------------- | ------------------------------------------------------- |
 | `target`   | string    | verplicht         | De `id` van het `NavigationBarMegaMenuPanel` dat sluit. |
-| `children` | ReactNode | kruis + "Sluiten" | Inhoud van de knop.                              |
+| `children` | ReactNode | kruis + "Sluiten" | Inhoud van de knop.                                     |
 
 ### NavigationBarMegaMenuTagline
 
