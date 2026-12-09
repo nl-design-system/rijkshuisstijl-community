@@ -1,9 +1,9 @@
 import { Component, Input } from '@angular/core';
 
 @Component({
-  selector: 'li[rhc-navbar-item]',
+  selector: 'li[rhc-navigation-bar-item]',
   imports: [],
-  templateUrl: './navbar-item.component.html',
+  templateUrl: './navigation-bar-item.component.html',
   host: {
     '[class.rhc-nav-bar__item]': 'true',
   },

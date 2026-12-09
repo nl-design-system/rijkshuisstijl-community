@@ -1,16 +1,16 @@
 import {
   Icon,
   Logo,
-  NavBar,
-  NavBarEnd,
-  NavBarIdentity,
-  NavBarItem,
-  NavBarLink,
-  NavBarMegaMenu,
-  NavBarMegaMenuClose,
-  NavBarMegaMenuPanel,
-  NavBarMegaMenuTrigger,
-  NavBarStart,
+  NavigationBar,
+  NavigationBarEnd,
+  NavigationBarIdentity,
+  NavigationBarItem,
+  NavigationBarLink,
+  NavigationBarMegaMenu,
+  NavigationBarMegaMenuClose,
+  NavigationBarMegaMenuPanel,
+  NavigationBarMegaMenuTrigger,
+  NavigationBarStart,
   PageHeader,
   Separator,
 } from '@rijkshuisstijl-community/components-react';
@@ -25,60 +25,62 @@ const Header = () => (
         <Logo organisation="Organisatie" subtitle="Wat wij doen">
           <Icon className="dutch-map" icon="nederland-map" />
         </Logo>
-        <NavBar aria-label="Overheid.nl">
-          <NavBarStart>
-            <NavBarIdentity primary href="/">
+        <NavigationBar aria-label="Overheid.nl">
+          <NavigationBarStart>
+            <NavigationBarIdentity primary href="/">
               Overheid.nl
-            </NavBarIdentity>
-            <NavBarMegaMenu>
+            </NavigationBarIdentity>
+            <NavigationBarMegaMenu>
               <div className="rhc-backdrop" />
-              <NavBarMegaMenuTrigger target="onderwerpen">Kies een onderwerp of dienst</NavBarMegaMenuTrigger>
-              <NavBarMegaMenuPanel id="onderwerpen">
+              <NavigationBarMegaMenuTrigger target="onderwerpen">
+                Kies een onderwerp of dienst
+              </NavigationBarMegaMenuTrigger>
+              <NavigationBarMegaMenuPanel id="onderwerpen">
                 {megaMenuContent}
-                <NavBarMegaMenuClose target="onderwerpen" />
-              </NavBarMegaMenuPanel>
-            </NavBarMegaMenu>
-          </NavBarStart>
-          <NavBarEnd className="overheid-nl-primary-navbar-end">
-            <NavBarItem>
+                <NavigationBarMegaMenuClose target="onderwerpen" />
+              </NavigationBarMegaMenuPanel>
+            </NavigationBarMegaMenu>
+          </NavigationBarStart>
+          <NavigationBarEnd className="overheid-nl-primary-navigation-bar-end">
+            <NavigationBarItem>
               <OverheidNlLanguageNavigation />
-            </NavBarItem>
-            <NavBarItem>
-              <NavBarLink href="/" iconEnd={<Icon icon="comment" />}>
+            </NavigationBarItem>
+            <NavigationBarItem>
+              <NavigationBarLink href="/" iconEnd={<Icon icon="comment" />}>
                 Contact
-              </NavBarLink>
-            </NavBarItem>
-          </NavBarEnd>
-        </NavBar>
+              </NavigationBarLink>
+            </NavigationBarItem>
+          </NavigationBarEnd>
+        </NavigationBar>
         <Separator className="overheid-nl-nav-bar__separator" />
-        <NavBar aria-label="Dataregister">
-          <NavBarStart>
-            <NavBarIdentity href="/">Dataregister</NavBarIdentity>
-            <NavBarItem>
-              <NavBarLink href="/">Data</NavBarLink>
-            </NavBarItem>
-            <NavBarItem>
-              <NavBarLink href="/">Impact</NavBarLink>
-            </NavBarItem>
-            <NavBarItem>
-              <NavBarLink current href="/">
+        <NavigationBar aria-label="Dataregister">
+          <NavigationBarStart>
+            <NavigationBarIdentity href="/">Dataregister</NavigationBarIdentity>
+            <NavigationBarItem>
+              <NavigationBarLink href="/">Data</NavigationBarLink>
+            </NavigationBarItem>
+            <NavigationBarItem>
+              <NavigationBarLink href="/">Impact</NavigationBarLink>
+            </NavigationBarItem>
+            <NavigationBarItem>
+              <NavigationBarLink current href="/">
                 Voorbeeldpagina
-              </NavBarLink>
-            </NavBarItem>
-          </NavBarStart>
-          <NavBarEnd>
-            <NavBarItem className="overheid-nl-header__button-item overheid-nl-header__button-item--secondary">
-              <NavBarLink href="/" icon={<Icon icon="zoek" />}>
+              </NavigationBarLink>
+            </NavigationBarItem>
+          </NavigationBarStart>
+          <NavigationBarEnd>
+            <NavigationBarItem className="overheid-nl-header__button-item overheid-nl-header__button-item--secondary">
+              <NavigationBarLink href="/" icon={<Icon icon="zoek" />}>
                 Zoeken
-              </NavBarLink>
-            </NavBarItem>
-            <NavBarItem className="overheid-nl-header__button-item overheid-nl-header__button-item--primary">
-              <NavBarLink href="/" icon={<Icon icon="inloggen" />}>
+              </NavigationBarLink>
+            </NavigationBarItem>
+            <NavigationBarItem className="overheid-nl-header__button-item overheid-nl-header__button-item--primary">
+              <NavigationBarLink href="/" icon={<Icon icon="inloggen" />}>
                 Inloggen
-              </NavBarLink>
-            </NavBarItem>
-          </NavBarEnd>
-        </NavBar>
+              </NavigationBarLink>
+            </NavigationBarItem>
+          </NavigationBarEnd>
+        </NavigationBar>
       </div>
     </div>
   </PageHeader>

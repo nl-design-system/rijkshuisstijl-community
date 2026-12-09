@@ -7,21 +7,21 @@ import { Link, LinkProps } from '@rijkshuisstijl-community/link-react/no-side-ef
 import clsx from 'clsx';
 import { PropsWithChildren } from 'react';
 
-export interface NavBarIdentityProps extends LinkProps {
+export interface NavigationBarIdentityProps extends LinkProps {
   href: string;
   primary?: boolean;
   /** Wordt verborgen op smalle schermen. Standaard `false`. */
   hideOnSmallViewport?: boolean;
 }
 
-export const NavBarIdentity = ({
+export const NavigationBarIdentity = ({
   children,
   className,
   href,
   primary,
   hideOnSmallViewport = false,
   ...restProps
-}: PropsWithChildren<NavBarIdentityProps>) => (
+}: PropsWithChildren<NavigationBarIdentityProps>) => (
   <li
     className={clsx(
       'rhc-nav-bar__item',
@@ -36,4 +36,4 @@ export const NavBarIdentity = ({
   </li>
 );
 
-NavBarIdentity.displayName = 'NavBarIdentity';
+NavigationBarIdentity.displayName = 'NavigationBarIdentity';

@@ -20,13 +20,13 @@
 
 ### Major Changes
 
-- ad0ee52: # NavBarLink
+- ad0ee52: # NavigationBarLink
   
-  De link in de NavBar is nu een eigen component: `NavBarLink`. `NavBarItem` gebruikt deze component voor de link.
+  De link in de NavigationBar is nu een eigen component: `NavigationBarLink`. `NavigationBarItem` gebruikt deze component voor de link.
   
-  De prop `items` van `NavBar` is nu een `ReactNode` in plaats van een array met objecten. Geef de items mee als `NavBarItem`-elementen, net als `endItems`.
+  De prop `items` van `NavigationBar` is nu een `ReactNode` in plaats van een array met objecten. Geef de items mee als `NavigationBarItem`-elementen, net als `endItems`.
   
-  Het oude type `NavBarLinkProps` heet nu `NavBarLinkData`. De naam `NavBarLinkProps` hoort nu bij de nieuwe component `NavBarLink`.
+  Het oude type `NavigationBarLinkProps` heet nu `NavigationBarLinkData`. De naam `NavigationBarLinkProps` hoort nu bij de nieuwe component `NavigationBarLink`.
 - 47932f6: # Navigation Bar: samenstelbaar en op basis van de Popover API
   
   De Navigation Bar is opnieuw opgezet. Je stelt de balk nu zelf samen uit losse onderdelen. Het mobiele menu en het megamenu gebruiken de native Popover API. Zo sluiten ze met `Escape`, door ernaast te klikken en als de toetsenbordfocus het paneel verlaat.
@@ -34,35 +34,35 @@
   ## Nieuwe opbouw
   
   ```tsx
-  <NavBar aria-label="Hoofdnavigatie">
-    <NavBarStart>
-      <NavBarIdentity href="/">Naam</NavBarIdentity>
-      <NavBarItem>
-        <NavBarLink href="/" >Home</NavbarLink>
-      </NavBarItem>
-      <NavBarMegaMenu>
-        <NavBarMegaMenuTrigger target="onderwerpen">Onderwerpen</NavBarMegaMenuTrigger>
-        <NavBarMegaMenuPanel id="onderwerpen">
-          <NavBarMegaMenuTagline>…</NavBarMegaMenuTagline>
-          <NavBarMegaMenuSeparator />
+  <NavigationBar aria-label="Hoofdnavigatie">
+    <NavigationBarStart>
+      <NavigationBarIdentity href="/">Naam</NavigationBarIdentity>
+      <NavigationBarItem>
+        <NavigationBarLink href="/" >Home</NavbarLink>
+      </NavigationBarItem>
+      <NavigationBarMegaMenu>
+        <NavigationBarMegaMenuTrigger target="onderwerpen">Onderwerpen</NavigationBarMegaMenuTrigger>
+        <NavigationBarMegaMenuPanel id="onderwerpen">
+          <NavigationBarMegaMenuTagline>…</NavigationBarMegaMenuTagline>
+          <NavigationBarMegaMenuSeparator />
           {/* eigen inhoud */}
-          <NavBarMegaMenuClose target="onderwerpen" />
-        </NavBarMegaMenuPanel>
-      </NavBarMegaMenu>
-    </NavBarStart>
-    <NavBarEnd>
-      <NavBarItem>
-        <NavBarLink href="/contact">Contact</NavBarLink>
-      </NavBarItem>
-    </NavBarEnd>
-  </NavBar>
+          <NavigationBarMegaMenuClose target="onderwerpen" />
+        </NavigationBarMegaMenuPanel>
+      </NavigationBarMegaMenu>
+    </NavigationBarStart>
+    <NavigationBarEnd>
+      <NavigationBarItem>
+        <NavigationBarLink href="/contact">Contact</NavigationBarLink>
+      </NavigationBarItem>
+    </NavigationBarEnd>
+  </NavigationBar>
   ```
   
-  - `NavBarStart` en `NavBarEnd` zijn de twee kanten van de balk.
-  - Op smalle schermen bundelt `NavBar` de items in een menu achter een menuknop. Met `persistOnSmallViewport` blijft een item in de balk staan. `NavBarIdentity` is standaard `persistent`, dit kan verborgen worden door `hideOnSmallViewport`.
-  - Op smalle schermen staat de inhoud van een `NavBarMegaMenuPanel` direct in het menu.
-  - `NavBarMegaMenuTrigger` en `NavBarMegaMenuClose` vinden het paneel via `target`, dat gelijk is aan de `id` van het paneel.
-  - `toggleLabel` op `NavBar` geeft de menuknop zijn toegankelijke naam (standaard "Menu"). `aria-label` is standaard "Hoofdnavigatie".
+  - `NavigationBarStart` en `NavigationBarEnd` zijn de twee kanten van de balk.
+  - Op smalle schermen bundelt `NavigationBar` de items in een menu achter een menuknop. Met `persistOnSmallViewport` blijft een item in de balk staan. `NavigationBarIdentity` is standaard `persistent`, dit kan verborgen worden door `hideOnSmallViewport`.
+  - Op smalle schermen staat de inhoud van een `NavigationBarMegaMenuPanel` direct in het menu.
+  - `NavigationBarMegaMenuTrigger` en `NavigationBarMegaMenuClose` vinden het paneel via `target`, dat gelijk is aan de `id` van het paneel.
+  - `toggleLabel` op `NavigationBar` geeft de menuknop zijn toegankelijke naam (standaard "Menu"). `aria-label` is standaard "Hoofdnavigatie".
   
   ## Page Header
   

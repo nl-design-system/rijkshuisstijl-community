@@ -607,7 +607,7 @@
 
 ### Patch Changes
 
-- e8dc080: Added a token to control the navbar fontsize and set the default to 20px
+- e8dc080: Added a token to control the navigation-bar fontsize and set the default to 20px
 
 ## 7.0.0
 

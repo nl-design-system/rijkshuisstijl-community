@@ -11,35 +11,35 @@
   ## Nieuwe opbouw
   
   ```tsx
-  <NavBar aria-label="Hoofdnavigatie">
-    <NavBarStart>
-      <NavBarIdentity href="/">Naam</NavBarIdentity>
-      <NavBarItem>
-        <NavBarLink href="/" >Home</NavbarLink>
-      </NavBarItem>
-      <NavBarMegaMenu>
-        <NavBarMegaMenuTrigger target="onderwerpen">Onderwerpen</NavBarMegaMenuTrigger>
-        <NavBarMegaMenuPanel id="onderwerpen">
-          <NavBarMegaMenuTagline>…</NavBarMegaMenuTagline>
-          <NavBarMegaMenuSeparator />
+  <NavigationBar aria-label="Hoofdnavigatie">
+    <NavigationBarStart>
+      <NavigationBarIdentity href="/">Naam</NavigationBarIdentity>
+      <NavigationBarItem>
+        <NavigationBarLink href="/" >Home</NavbarLink>
+      </NavigationBarItem>
+      <NavigationBarMegaMenu>
+        <NavigationBarMegaMenuTrigger target="onderwerpen">Onderwerpen</NavigationBarMegaMenuTrigger>
+        <NavigationBarMegaMenuPanel id="onderwerpen">
+          <NavigationBarMegaMenuTagline>…</NavigationBarMegaMenuTagline>
+          <NavigationBarMegaMenuSeparator />
           {/* eigen inhoud */}
-          <NavBarMegaMenuClose target="onderwerpen" />
-        </NavBarMegaMenuPanel>
-      </NavBarMegaMenu>
-    </NavBarStart>
-    <NavBarEnd>
-      <NavBarItem>
-        <NavBarLink href="/contact">Contact</NavBarLink>
-      </NavBarItem>
-    </NavBarEnd>
-  </NavBar>
+          <NavigationBarMegaMenuClose target="onderwerpen" />
+        </NavigationBarMegaMenuPanel>
+      </NavigationBarMegaMenu>
+    </NavigationBarStart>
+    <NavigationBarEnd>
+      <NavigationBarItem>
+        <NavigationBarLink href="/contact">Contact</NavigationBarLink>
+      </NavigationBarItem>
+    </NavigationBarEnd>
+  </NavigationBar>
   ```
   
-  - `NavBarStart` en `NavBarEnd` zijn de twee kanten van de balk.
-  - Op smalle schermen bundelt `NavBar` de items in een menu achter een menuknop. Met `persistOnSmallViewport` blijft een item in de balk staan. `NavBarIdentity` is standaard `persistent`, dit kan verborgen worden door `hideOnSmallViewport`.
-  - Op smalle schermen staat de inhoud van een `NavBarMegaMenuPanel` direct in het menu.
-  - `NavBarMegaMenuTrigger` en `NavBarMegaMenuClose` vinden het paneel via `target`, dat gelijk is aan de `id` van het paneel.
-  - `toggleLabel` op `NavBar` geeft de menuknop zijn toegankelijke naam (standaard "Menu"). `aria-label` is standaard "Hoofdnavigatie".
+  - `NavigationBarStart` en `NavigationBarEnd` zijn de twee kanten van de balk.
+  - Op smalle schermen bundelt `NavigationBar` de items in een menu achter een menuknop. Met `persistOnSmallViewport` blijft een item in de balk staan. `NavigationBarIdentity` is standaard `persistent`, dit kan verborgen worden door `hideOnSmallViewport`.
+  - Op smalle schermen staat de inhoud van een `NavigationBarMegaMenuPanel` direct in het menu.
+  - `NavigationBarMegaMenuTrigger` en `NavigationBarMegaMenuClose` vinden het paneel via `target`, dat gelijk is aan de `id` van het paneel.
+  - `toggleLabel` op `NavigationBar` geeft de menuknop zijn toegankelijke naam (standaard "Menu"). `aria-label` is standaard "Hoofdnavigatie".
   
   ## Page Header
   

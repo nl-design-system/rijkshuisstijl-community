@@ -8,6 +8,6 @@ import '@rijkshuisstijl-community/paragraph-react';
 import '@rijkshuisstijl-community/separator-react';
 
 export * from './MegaMenu';
-export * from './NavBar';
-export * from './NavBarIdentity';
-export * from './NavBarLink';
+export * from './NavigationBar';
+export * from './NavigationBarIdentity';
+export * from './NavigationBarLink';
