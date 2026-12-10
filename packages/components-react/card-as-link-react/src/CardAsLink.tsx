@@ -5,7 +5,9 @@
 import { Image } from '@rijkshuisstijl-community/image-react/no-side-effects';
 import { Link } from '@rijkshuisstijl-community/link-react/no-side-effects';
 import clsx from 'clsx';
-import { PropsWithChildren, ReactNode, Ref } from 'react';
+import { ElementType, PropsWithChildren, ReactNode, Ref } from 'react';
+
+type HeadingLevel = 1 | 2 | 3 | 4 | 5 | 6;
 
 interface CardAsLinkPropsBase {
   href: string;
@@ -13,6 +15,7 @@ interface CardAsLinkPropsBase {
   title?: string;
   className?: string;
   heading: ReactNode;
+  headingLevel?: HeadingLevel;
   ref?: Ref<HTMLDivElement>;
 }
 
@@ -39,6 +42,23 @@ export interface CardAsLinkProps extends BaseCardAsLinkProps {
   imageSrc?: string;
   imageAlt?: string;
 }
+
+const CardHeading = ({
+  level,
+  children,
+  className,
+}: {
+  level?: HeadingLevel;
+  children: ReactNode;
+  className?: string;
+}) => {
+  const HeadingTag: ElementType = level ? `h${level}` : 'div';
+
+  return <HeadingTag className={className}>{children}</HeadingTag>;
+};
+
+CardHeading.displayName = 'CardHeading';
+
 export const CardAsLink = (
   props: PropsWithChildren<CardAsLinkProps | FullBleedCardAsLinkProps | HorizontalImageCardAsLinkProps>,
 ) => {
@@ -61,6 +81,7 @@ CardAsLink.displayName = 'CardAsLink';
 const DefaultCardAsLink = ({
   ref,
   heading,
+  headingLevel,
   className,
   imageSrc,
   icon,
@@ -79,7 +100,9 @@ const DefaultCardAsLink = ({
   return (
     <div className={clsx('rhc-card-as-link', 'rhc-card-as-link--default', className)} ref={ref} {...restProps}>
       <div className="rhc-card-as-link__content">
-        <div className="rhc-card-as-link__heading">{heading}</div>
+        <CardHeading className="rhc-card-as-link__heading" level={headingLevel}>
+          {heading}
+        </CardHeading>
         {imageSrc && (
           <div className="rhc-card-as-link__image-container" data-testid="rhc-card-as-link__image-container">
             <Image alt={imageAlt} className="rhc-card-as-link__image" presentation={imagePresentation} src={imageSrc} />
