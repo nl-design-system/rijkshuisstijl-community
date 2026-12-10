@@ -1,5 +1,13 @@
 # @rijkshuisstijl-community/language-navigation-react
 
+## 2.1.2
+
+### Patch Changes
+
+- Updated dependencies [eabea01]
+- Updated dependencies [365bb6b]
+  - @rijkshuisstijl-community/language-navigation-css@1.2.1
+
 ## 2.1.1
 
 ### Patch Changes

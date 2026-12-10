@@ -1,5 +1,19 @@
 # @rijkshuisstijl-community/navigation-bar-react
 
+## 3.0.0
+
+### Major Changes
+
+- 365bb6b: Rename NavBar component to NavigationBar
+
+### Patch Changes
+
+- ff0a912: Mobiel menu en megamenu hebben in Safari 26 weer de juiste hoogte: ze klappen niet meer in tot een paar pixels en vallen niet buiten het scherm (ook zonder ondersteuning voor `stretch`).
+- Updated dependencies [365bb6b]
+- Updated dependencies [ff0a912]
+- Updated dependencies [eabea01]
+  - @rijkshuisstijl-community/navigation-bar-css@3.0.0
+
 ## 2.0.1
 
 ### Patch Changes
