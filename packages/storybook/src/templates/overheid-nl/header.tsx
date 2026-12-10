@@ -32,9 +32,7 @@ const Header = () => (
             </NavigationBarIdentity>
             <NavigationBarMegaMenu>
               <div className="rhc-backdrop" />
-              <NavigationBarMegaMenuTrigger target="onderwerpen">
-                Kies een onderwerp of dienst
-              </NavigationBarMegaMenuTrigger>
+              <NavigationBarMegaMenuTrigger target="onderwerpen">Menu</NavigationBarMegaMenuTrigger>
               <NavigationBarMegaMenuPanel id="onderwerpen">
                 {megaMenuContent}
                 <NavigationBarMegaMenuClose target="onderwerpen" />
