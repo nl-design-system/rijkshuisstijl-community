@@ -1,5 +1,12 @@
 # @rijkshuisstijl-community/page-header-react
 
+## 1.1.2
+
+### Patch Changes
+
+- Updated dependencies [365bb6b]
+  - @rijkshuisstijl-community/page-header-css@0.1.1
+
 ## 1.1.1
 
 ### Patch Changes
