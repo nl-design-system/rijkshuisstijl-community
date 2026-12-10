@@ -134,9 +134,7 @@ export const WithMegaMenu: Story = {
             Overheid.nl
           </NavigationBarIdentity>
           <NavigationBarMegaMenu>
-            <NavigationBarMegaMenuTrigger target="onderwerpen">
-              Kies een onderwerp of dienst
-            </NavigationBarMegaMenuTrigger>
+            <NavigationBarMegaMenuTrigger target="onderwerpen">Menu</NavigationBarMegaMenuTrigger>
             <NavigationBarMegaMenuPanel id="onderwerpen">
               <NavigationBarMegaMenuTagline>
                 Ingang naar informatie en diensten van alle overheden
