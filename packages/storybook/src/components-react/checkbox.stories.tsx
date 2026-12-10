@@ -68,13 +68,6 @@ export const Hover: Story = {
 };
 
 export const Focus: Story = {
-  decorators: [
-    (Story) => (
-      <div style={{ padding: '1rem' }}>
-        <Story />
-      </div>
-    ),
-  ],
   parameters: {
     pseudo: { focus: true },
   },
@@ -186,13 +179,6 @@ export const IndeterminateAndFocus: Story = {
 };
 
 export const IndeterminateAndFocusVisible: Story = {
-  decorators: [
-    (Story) => (
-      <div style={{ padding: '1rem' }}>
-        <Story />
-      </div>
-    ),
-  ],
   args: {
     indeterminate: true,
   },
