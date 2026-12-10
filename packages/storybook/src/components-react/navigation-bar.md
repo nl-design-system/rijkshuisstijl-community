@@ -14,7 +14,7 @@ De Navigation Bar is de hoofdnavigatie van een pagina. De onderdelen, zoals `Nav
       <NavigationBarLink href="/">Home</NavigationBarLink>
     </NavigationBarItem>
     <NavigationBarMegaMenu>
-      <NavigationBarMegaMenuTrigger target="onderwerpen">Kies een onderwerp of dienst</NavigationBarMegaMenuTrigger>
+      <NavigationBarMegaMenuTrigger target="onderwerpen">Menu</NavigationBarMegaMenuTrigger>
       <NavigationBarMegaMenuPanel id="onderwerpen">
         <NavigationBarMegaMenuTagline />
         <NavigationBarMegaMenuSeparator />
@@ -127,7 +127,7 @@ import { Heading, LinkList, LinkListLink, NavigationBar } from '@rijkshuisstijl-
       Overheid.nl
     </NavigationBarIdentity>
     <NavigationBarMegaMenu>
-      <NavigationBarMegaMenuTrigger target="onderwerpen">Kies een onderwerp of dienst</NavigationBarMegaMenuTrigger>
+      <NavigationBarMegaMenuTrigger target="onderwerpen">Menu</NavigationBarMegaMenuTrigger>
       <NavigationBarMegaMenuPanel id="onderwerpen">
         <NavigationBarMegaMenuTagline>
           Ingang naar informatie en diensten van alle overheden
@@ -205,10 +205,10 @@ Rendert een `<li>` en accepteert alle attributen van een `<li>`. Bevat de `Trigg
 
 ### NavigationBarMegaMenuTrigger
 
-| Prop       | Type      | Default   | Beschrijving                                                        |
-| ---------- | --------- | --------- | ------------------------------------------------------------------- |
-| `target`   | string    | verplicht | De `id` van het `NavigationBarMegaMenuPanel` dat opent.             |
-| `children` | ReactNode | -         | Tekst van de menuknop, bijvoorbeeld "Kies een onderwerp of dienst". |
+| Prop       | Type      | Default   | Beschrijving                                            |
+| ---------- | --------- | --------- | ------------------------------------------------------- |
+| `target`   | string    | verplicht | De `id` van het `NavigationBarMegaMenuPanel` dat opent. |
+| `children` | ReactNode | -         | Tekst van de menuknop, bijvoorbeeld "Menu".             |
 
 ### NavigationBarMegaMenuPanel
 
