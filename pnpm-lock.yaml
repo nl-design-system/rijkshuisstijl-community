@@ -713,6 +713,9 @@ importers:
       '@utrecht/checkbox-css':
         specifier: 1.6.1
         version: 1.6.1
+      '@utrecht/focus-ring-css':
+        specifier: 4.0.0
+        version: 4.0.0
     devDependencies:
       '@rijkshuisstijl-community/build-utils-css':
         specifier: workspace:*
@@ -758,8 +761,8 @@ importers:
         specifier: 1.0.1
         version: 1.0.1
       '@utrecht/focus-ring-css':
-        specifier: 2.3.1
-        version: 2.3.1
+        specifier: 4.0.0
+        version: 4.0.0
     devDependencies:
       '@rijkshuisstijl-community/build-utils-css':
         specifier: workspace:*
@@ -776,6 +779,18 @@ importers:
       '@rijkshuisstijl-community/build-utils-css':
         specifier: workspace:*
         version: link:../../build-utils-css
+      chokidar-cli:
+        specifier: 3.0.0
+        version: 3.0.0
+
+  packages/components-css/document-css:
+    devDependencies:
+      '@rijkshuisstijl-community/build-utils-css':
+        specifier: workspace:*
+        version: link:../../build-utils-css
+      '@utrecht/document-css':
+        specifier: 1.5.1
+        version: 1.5.1
       chokidar-cli:
         specifier: 3.0.0
         version: 3.0.0
@@ -899,8 +914,8 @@ importers:
         specifier: workspace:*
         version: link:../link-css
       '@utrecht/focus-ring-css':
-        specifier: 2.3.1
-        version: 2.3.1
+        specifier: 4.0.0
+        version: 4.0.0
       '@utrecht/listbox-css':
         specifier: 2.1.1
         version: 2.1.1
@@ -980,6 +995,9 @@ importers:
       '@rijkshuisstijl-community/data-summary-css':
         specifier: workspace:*
         version: link:../data-summary-css
+      '@rijkshuisstijl-community/document-css':
+        specifier: workspace:*
+        version: link:../document-css
       '@rijkshuisstijl-community/dot-badge-css':
         specifier: workspace:*
         version: link:../dot-badge-css
@@ -1149,8 +1167,8 @@ importers:
         specifier: 1.6.0
         version: 1.6.0
       '@utrecht/focus-ring-css':
-        specifier: 2.3.1
-        version: 2.3.1
+        specifier: 4.0.0
+        version: 4.0.0
       '@utrecht/form-field-css':
         specifier: 1.5.1
         version: 1.5.1
@@ -1472,8 +1490,8 @@ importers:
   packages/components-css/root-css:
     dependencies:
       '@utrecht/focus-ring-css':
-        specifier: 2.3.1
-        version: 2.3.1
+        specifier: 4.0.0
+        version: 4.0.0
       '@utrecht/root-css':
         specifier: 4.1.2
         version: 4.1.2
@@ -1527,9 +1545,9 @@ importers:
 
   packages/components-css/skip-link-css:
     dependencies:
-      '@nl-design-system-candidate/skip-link-css':
-        specifier: 1.0.5
-        version: 1.0.5
+      '@utrecht/focus-ring-css':
+        specifier: 4.0.0
+        version: 4.0.0
     devDependencies:
       '@rijkshuisstijl-community/build-utils-css':
         specifier: workspace:*
@@ -14064,9 +14082,6 @@ packages:
 
   '@utrecht/figure-css@3.0.1':
     resolution: {integrity: sha512-jZ4gdgnkWTW2/Xj4XsPEv3JoHbNOD8PTBCGH7oOgvZ3j7Tf6nr2PQ/o2ywz8+YqfP+mwVpfn6fX1GK+ujU2NWQ==}
-
-  '@utrecht/focus-ring-css@2.3.1':
-    resolution: {integrity: sha512-mmZeNnp2VeYVrnG0uhgkLcX2nVuMW0+oZjJ7lCI1FFODpj3ORmtTi7N5UNjhM3Pyppg5LdDwqMM6jF9clPg5Yg==}
 
   '@utrecht/focus-ring-css@4.0.0':
     resolution: {integrity: sha512-Gl1Bo5rmA2AWhgWFxX37pbrAIwjwPEdT7qkE2qXN2Gg68z62Sgkz4XoW15TE4GsnadfShP5kx7eNS3Ee2MDWew==}
@@ -27878,8 +27893,6 @@ snapshots:
   '@utrecht/figure-css@3.0.0': {}
 
   '@utrecht/figure-css@3.0.1': {}
-
-  '@utrecht/focus-ring-css@2.3.1': {}
 
   '@utrecht/focus-ring-css@4.0.0': {}
 
