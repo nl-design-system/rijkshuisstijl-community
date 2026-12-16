@@ -47,7 +47,7 @@ Gebruik in het primary gedeelte het `rhc-grid` grid-systeem als je de inhoud in 
 
 ```jsx
 import '@rijkshuisstijl-community/footer-css/dist/index.css';
-import '@rijkshuisstijl-community/section-css/dist/index.css';
+import '@rijkshuisstijl-community/page-section-css/dist/index.css';
 import '@rijkshuisstijl-community/grid-css/dist/index.css';
 import { Heading, Icon, Link, LinkList, LinkListLink, Separator } from '@rijkshuisstijl-community/components-react';
 

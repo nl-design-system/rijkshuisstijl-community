@@ -1,5 +1,5 @@
 import '@rijkshuisstijl-community/footer-css/dist/index.css';
-import '@rijkshuisstijl-community/section-css/dist/index.css';
+import '@rijkshuisstijl-community/page-section-css/dist/index.css';
 import '@rijkshuisstijl-community/grid-css/dist/index.css';
 import { Heading, Icon, Link, LinkList, LinkListLink, Separator } from '@rijkshuisstijl-community/components-react';
 import { mergeMarkdown } from '@rijkshuisstijl-community/storybook-tooling/markdownUtils';
