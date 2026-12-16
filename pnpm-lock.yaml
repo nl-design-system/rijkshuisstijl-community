@@ -1073,6 +1073,9 @@ importers:
       '@rijkshuisstijl-community/page-number-navigation-css':
         specifier: workspace:*
         version: link:../page-number-navigation-css
+      '@rijkshuisstijl-community/page-section-css':
+        specifier: workspace:*
+        version: link:../page-section-css
       '@rijkshuisstijl-community/paragraph-css':
         specifier: workspace:*
         version: link:../paragraph-css
@@ -1091,9 +1094,6 @@ importers:
       '@rijkshuisstijl-community/rounded-corner-css':
         specifier: workspace:*
         version: link:../rounded-corner-css
-      '@rijkshuisstijl-community/section-css':
-        specifier: workspace:*
-        version: link:../section-css
       '@rijkshuisstijl-community/separator-css':
         specifier: workspace:*
         version: link:../separator-css
@@ -1441,6 +1441,15 @@ importers:
         specifier: 3.0.0
         version: 3.0.0
 
+  packages/components-css/page-section-css:
+    devDependencies:
+      '@rijkshuisstijl-community/build-utils-css':
+        specifier: workspace:*
+        version: link:../../build-utils-css
+      chokidar-cli:
+        specifier: 3.0.0
+        version: 3.0.0
+
   packages/components-css/paragraph-css:
     dependencies:
       '@nl-design-system-candidate/paragraph-css':
@@ -1513,15 +1522,6 @@ importers:
         version: 3.0.0
 
   packages/components-css/rounded-corner-css:
-    devDependencies:
-      '@rijkshuisstijl-community/build-utils-css':
-        specifier: workspace:*
-        version: link:../../build-utils-css
-      chokidar-cli:
-        specifier: 3.0.0
-        version: 3.0.0
-
-  packages/components-css/section-css:
     devDependencies:
       '@rijkshuisstijl-community/build-utils-css':
         specifier: workspace:*
@@ -4070,9 +4070,9 @@ importers:
       '@rijkshuisstijl-community/grid-css':
         specifier: workspace:*
         version: link:../../components-css/grid-css
-      '@rijkshuisstijl-community/section-css':
+      '@rijkshuisstijl-community/page-section-css':
         specifier: workspace:*
-        version: link:../../components-css/section-css
+        version: link:../../components-css/page-section-css
       '@rijkshuisstijl-community/separator-react':
         specifier: workspace:*
         version: link:../separator-react
@@ -8842,9 +8842,9 @@ importers:
       '@rijkshuisstijl-community/grid-css':
         specifier: workspace:*
         version: link:../components-css/grid-css
-      '@rijkshuisstijl-community/section-css':
+      '@rijkshuisstijl-community/page-section-css':
         specifier: workspace:*
-        version: link:../components-css/section-css
+        version: link:../components-css/page-section-css
       '@rijkshuisstijl-community/storybook-tooling':
         specifier: workspace:*
         version: link:../storybook-tooling
@@ -18678,6 +18678,7 @@ packages:
   ng-packagr@21.2.7:
     resolution: {integrity: sha512-G1LWptU48IbGQcAqW77JfPpGwga5dI+XUOsyBDD1zPuA1QeLqnQTPqV4tSkbL8WZJwwmqgttRrL89DD35p8vuQ==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0}
+    deprecated: This package is deprecated. Use the Angular CLI library builder (@angular/build:library) instead.
     hasBin: true
     peerDependencies:
       '@angular/compiler-cli': ^21.0.0 || ^21.2.0-next
