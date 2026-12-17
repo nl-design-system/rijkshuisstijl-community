@@ -1,6 +1,6 @@
 import OverheidNlFooter from './footer';
 import OverheidNlHeader from './header';
-import '@rijkshuisstijl-community/section-css/dist/index.css';
+import '@rijkshuisstijl-community/page-section-css/dist/index.css';
 import '@rijkshuisstijl-community/grid-css/dist/index.css';
 import './backdrop.css';
 

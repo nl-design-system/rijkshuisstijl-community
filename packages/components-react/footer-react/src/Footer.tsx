@@ -2,7 +2,7 @@ import { Separator } from '@rijkshuisstijl-community/separator-react';
 import clsx from 'clsx';
 import { ReactNode } from 'react';
 import '@rijkshuisstijl-community/footer-css/dist/index.css';
-import '@rijkshuisstijl-community/section-css/dist/index.css';
+import '@rijkshuisstijl-community/page-section-css/dist/index.css';
 import '@rijkshuisstijl-community/grid-css/dist/index.css';
 
 export type TaglineProps = {
