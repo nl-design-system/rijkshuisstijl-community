@@ -1,0 +1,35 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Pagina Opzet" />
+
+in Rijkshuisstijl community, hebben we basis pagina opzet bedacht met een Page Header, een Page Footer en een of meerdere Page Sections.
+Met die manier kan jij elke pagina bouwen.
+
+Hieronder zie je een voorbeeldpagina.
+
+```
+<div style={{ border: '1px solid #ccc' }}>
+  <header className="rhc-page-header">
+    {/* Page Header inhoud */}
+    Page Header
+  </header>
+
+  <section className="rhc-page-section">
+    <div className="rhc-page-section__content">
+      Page Section 1
+    </div>
+  </section>
+
+  <section className="rhc-page-section" style={{ backgroundColor: '#f3f3f3' }}>
+    <div className="rhc-page-section__content">
+      Page Section 2 (andere achtergrondkleur voor een odd/even ritme)
+    </div>
+  </section>
+
+  <footer className="rhc-page-footer">
+    {/* Page Footer inhoud */}
+    Page Footer
+  </footer>
+</div>
+
+```
