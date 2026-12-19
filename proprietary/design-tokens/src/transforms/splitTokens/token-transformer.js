@@ -1,7 +1,7 @@
 import { existsSync, mkdirSync } from 'node:fs';
 import { readFile, writeFile } from 'node:fs/promises';
 
-const TOKENS_FILE = './figma/figma.tokens.json';
+const TOKENS_FILE = './figma/workaround.tokens.json';
 
 export const ALWAYS_ON = 'Always on';
 const IGNORE = new Set(['Viewport']);
