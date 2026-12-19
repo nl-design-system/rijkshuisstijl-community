@@ -1,5 +1,16 @@
 # @rijkshuisstijl-community/components-react
 
+## 18.0.2
+
+### Patch Changes
+
+- Updated dependencies [365bb6b]
+- Updated dependencies [ff0a912]
+  - @rijkshuisstijl-community/navigation-bar-react@3.0.0
+  - @rijkshuisstijl-community/page-number-navigation-react@1.0.5
+  - @rijkshuisstijl-community/language-navigation-react@2.1.2
+  - @rijkshuisstijl-community/page-header-react@1.1.2
+
 ## 18.0.1
 
 ### Patch Changes
