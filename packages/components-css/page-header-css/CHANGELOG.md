@@ -1,5 +1,11 @@
 # @rijkshuisstijl-community/page-header-css
 
+## 0.1.1
+
+### Patch Changes
+
+- 365bb6b: Rename NavBar component to NavigationBar
+
 ## 0.1.0
 
 ### Minor Changes
