@@ -1,5 +1,13 @@
 # @rijkshuisstijl-community/components-twig
 
+## 4.2.2
+
+### Patch Changes
+
+- 1b9d42f: security fix
+- Updated dependencies [5e7ce59]
+  - @rijkshuisstijl-community/components-css@20.0.0
+
 ## 4.2.1
 
 ### Patch Changes
