@@ -1,5 +1,11 @@
 # @rijkshuisstijl-community/design-tokens
 
+## 18.1.2
+
+### Patch Changes
+
+- 4109f42: De Utrecht tokens teruggezet voor de Utrecht Footer
+
 ## 18.1.1
 
 ### Patch Changes
