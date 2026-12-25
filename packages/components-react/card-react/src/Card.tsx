@@ -9,7 +9,7 @@ import React from 'react';
 import { forwardRef, type HTMLAttributes, JSX, type ReactNode } from 'react';
 
 export interface CardProps extends HTMLAttributes<HTMLDivElement> {
-  heading: ReactNode;
+  heading?: ReactNode;
   headingLevel?: 1 | 2 | 3 | 4 | 5 | 6;
   subheading?: ReactNode;
   description?: ReactNode;
@@ -56,15 +56,17 @@ export const Card = forwardRef<HTMLDivElement, CardProps>(
         {image && <div className="rhc-card__image">{image}</div>}
 
         <div className="rhc-card__content">
-          <HTMLHeading className="rhc-card__heading" level={headingLevel}>
-            {href ? (
-              <Link className="rhc-card__link" href={href} target={target} title={title}>
-                {heading}
-              </Link>
-            ) : (
-              heading
-            )}
-          </HTMLHeading>
+          {heading && (
+            <HTMLHeading className="rhc-card__heading" level={headingLevel}>
+              {href ? (
+                <Link className="rhc-card__link" href={href} target={target} title={title}>
+                  {heading}
+                </Link>
+              ) : (
+                heading
+              )}
+            </HTMLHeading>
+          )}
 
           {subheading && <p className="rhc-card__subheading">{subheading}</p>}
 
